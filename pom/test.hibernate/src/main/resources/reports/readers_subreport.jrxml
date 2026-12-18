@@ -2,31 +2,82 @@
 <jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports"
               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
               xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd"
-              name="readers_subreport"
-              pageWidth="555" pageHeight="600" columnWidth="555"
+              name="readers_subreport" pageWidth="555" pageHeight="800" columnWidth="555"
               leftMargin="0" rightMargin="0" topMargin="0" bottomMargin="0"
               whenNoDataType="AllSectionsNoDetail">
 
+    <style name="Base" isDefault="true" fontName="LibrarySans" fontSize="9"/>
+    <style name="Head" style="Base" isBold="true"/>
+    <style name="Total" style="Base" fontSize="10" isBold="true"/>
+
     <field name="studentCardNumber" class="java.lang.String"/>
-    <field name="name" class="java.lang.String"/>
     <field name="surname" class="java.lang.String"/>
+    <field name="name" class="java.lang.String"/>
     <field name="borrowedCount" class="java.lang.Integer"/>
 
+    <variable name="ReadersCount" class="java.lang.Integer" calculation="Count">
+        <variableExpression><![CDATA[$F{studentCardNumber}]]></variableExpression>
+    </variable>
+    <variable name="BorrowedTotal" class="java.lang.Integer" calculation="Sum">
+        <variableExpression><![CDATA[$F{borrowedCount}]]></variableExpression>
+    </variable>
+
     <columnHeader>
-        <band height="15">
-            <staticText><reportElement x="0" y="0" width="120" height="15"/><box><pen lineWidth="0.5"/></box><textElement><font fontName="DejaVu Sans" size="9" isBold="true"/></textElement><text><![CDATA[Номер билета]]></text></staticText>
-            <staticText><reportElement x="120" y="0" width="150" height="15"/><box><pen lineWidth="0.5"/></box><textElement><font fontName="DejaVu Sans" size="9" isBold="true"/></textElement><text><![CDATA[Имя]]></text></staticText>
-            <staticText><reportElement x="270" y="0" width="180" height="15"/><box><pen lineWidth="0.5"/></box><textElement><font fontName="DejaVu Sans" size="9" isBold="true"/></textElement><text><![CDATA[Фамилия]]></text></staticText>
-            <staticText><reportElement x="450" y="0" width="105" height="15"/><box><pen lineWidth="0.5"/></box><textElement><font fontName="DejaVu Sans" size="9" isBold="true"/></textElement><text><![CDATA[Книг на руках]]></text></staticText>
+        <band height="22">
+            <staticText>
+                <reportElement style="Head" mode="Opaque" backcolor="#E8E2D4" x="0" y="0" width="120" height="22"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <text><![CDATA[Номер билета]]></text>
+            </staticText>
+            <staticText>
+                <reportElement style="Head" mode="Opaque" backcolor="#E8E2D4" x="120" y="0" width="170" height="22"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <text><![CDATA[Фамилия]]></text>
+            </staticText>
+            <staticText>
+                <reportElement style="Head" mode="Opaque" backcolor="#E8E2D4" x="290" y="0" width="170" height="22"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <text><![CDATA[Имя]]></text>
+            </staticText>
+            <staticText>
+                <reportElement style="Head" mode="Opaque" backcolor="#E8E2D4" x="460" y="0" width="95" height="22"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <text><![CDATA[Книг на руках]]></text>
+            </staticText>
         </band>
     </columnHeader>
 
     <detail>
-        <band height="15">
-            <textField><reportElement x="0" y="0" width="120" height="15"/><box><pen lineWidth="0.5"/></box><textElement><font fontName="DejaVu Sans" size="8"/></textElement><textFieldExpression><![CDATA[$F{studentCardNumber}]]></textFieldExpression></textField>
-            <textField><reportElement x="120" y="0" width="150" height="15"/><box><pen lineWidth="0.5"/></box><textElement><font fontName="DejaVu Sans" size="8"/></textElement><textFieldExpression><![CDATA[$F{name}]]></textFieldExpression></textField>
-            <textField><reportElement x="270" y="0" width="180" height="15"/><box><pen lineWidth="0.5"/></box><textElement><font fontName="DejaVu Sans" size="8"/></textElement><textFieldExpression><![CDATA[$F{surname}]]></textFieldExpression></textField>
-            <textField><reportElement x="450" y="0" width="105" height="15"/><box><pen lineWidth="0.5"/></box><textElement textAlignment="Center"><font fontName="DejaVu Sans" size="8"/></textElement><textFieldExpression><![CDATA[$F{borrowedCount}]]></textFieldExpression></textField>
+        <band height="16">
+            <textField isBlankWhenNull="true">
+                <reportElement style="Base" x="0" y="0" width="120" height="16"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{studentCardNumber}]]></textFieldExpression>
+            </textField>
+            <textField isBlankWhenNull="true" textAdjust="StretchHeight">
+                <reportElement style="Base" x="120" y="0" width="170" height="16"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{surname}]]></textFieldExpression>
+            </textField>
+            <textField isBlankWhenNull="true" textAdjust="StretchHeight">
+                <reportElement style="Base" x="290" y="0" width="170" height="16"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{name}]]></textFieldExpression>
+            </textField>
+            <textField>
+                <reportElement style="Base" x="460" y="0" width="95" height="16"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{borrowedCount} + " из 5"]]></textFieldExpression>
+            </textField>
         </band>
     </detail>
+
+    <summary>
+        <band height="26">
+            <textField>
+                <reportElement style="Total" x="0" y="4" width="555" height="16"/>
+                <textFieldExpression><![CDATA["Читателей: " + ($V{ReadersCount} == null ? 0 : $V{ReadersCount}) + "    Книг на руках: " + ($V{BorrowedTotal} == null ? 0 : $V{BorrowedTotal})]]></textFieldExpression>
+            </textField>
+        </band>
+    </summary>
 </jasperReport>

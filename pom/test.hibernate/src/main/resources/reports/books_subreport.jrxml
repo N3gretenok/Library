@@ -2,37 +2,136 @@
 <jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports"
               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
               xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd"
-              name="books_subreport"
-              pageWidth="555" pageHeight="600" columnWidth="555"
+              name="books_subreport" pageWidth="555" pageHeight="800" columnWidth="555"
               leftMargin="0" rightMargin="0" topMargin="0" bottomMargin="0"
               whenNoDataType="AllSectionsNoDetail">
+
+    <style name="Base" isDefault="true" fontName="LibrarySans" fontSize="9"/>
+    <style name="Head" style="Base" isBold="true"/>
+    <style name="Total" style="Base" fontSize="10" isBold="true"/>
 
     <field name="cipher" class="java.lang.String"/>
     <field name="title" class="java.lang.String"/>
     <field name="author" class="java.lang.String"/>
     <field name="year" class="java.lang.Integer"/>
     <field name="genre" class="java.lang.String"/>
-    <field name="status" class="java.lang.String"/>
+    <field name="totalCopies" class="java.lang.Integer"/>
+    <field name="availableCopies" class="java.lang.Integer"/>
+    <field name="issuedCopies" class="java.lang.Integer"/>
+
+    <variable name="Titles" class="java.lang.Integer" calculation="Count">
+        <variableExpression><![CDATA[$F{cipher}]]></variableExpression>
+    </variable>
+    <variable name="TotalCopies" class="java.lang.Integer" calculation="Sum">
+        <variableExpression><![CDATA[$F{totalCopies}]]></variableExpression>
+    </variable>
+    <variable name="AvailableCopies" class="java.lang.Integer" calculation="Sum">
+        <variableExpression><![CDATA[$F{availableCopies}]]></variableExpression>
+    </variable>
+    <variable name="IssuedCopies" class="java.lang.Integer" calculation="Sum">
+        <variableExpression><![CDATA[$F{issuedCopies}]]></variableExpression>
+    </variable>
 
     <columnHeader>
-        <band height="15">
-            <staticText><reportElement x="0" y="0" width="60" height="15"/><box><pen lineWidth="0.5"/></box><textElement><font fontName="DejaVu Sans" size="9" isBold="true"/></textElement><text><![CDATA[Шифр]]></text></staticText>
-            <staticText><reportElement x="60" y="0" width="180" height="15"/><box><pen lineWidth="0.5"/></box><textElement><font fontName="DejaVu Sans" size="9" isBold="true"/></textElement><text><![CDATA[Название]]></text></staticText>
-            <staticText><reportElement x="240" y="0" width="130" height="15"/><box><pen lineWidth="0.5"/></box><textElement><font fontName="DejaVu Sans" size="9" isBold="true"/></textElement><text><![CDATA[Автор]]></text></staticText>
-            <staticText><reportElement x="370" y="0" width="50" height="15"/><box><pen lineWidth="0.5"/></box><textElement><font fontName="DejaVu Sans" size="9" isBold="true"/></textElement><text><![CDATA[Год]]></text></staticText>
-            <staticText><reportElement x="420" y="0" width="75" height="15"/><box><pen lineWidth="0.5"/></box><textElement><font fontName="DejaVu Sans" size="9" isBold="true"/></textElement><text><![CDATA[Жанр]]></text></staticText>
-            <staticText><reportElement x="495" y="0" width="60" height="15"/><box><pen lineWidth="0.5"/></box><textElement><font fontName="DejaVu Sans" size="9" isBold="true"/></textElement><text><![CDATA[Статус]]></text></staticText>
+        <band height="22">
+            <staticText>
+                <reportElement style="Head" mode="Opaque" backcolor="#E8E2D4" x="0" y="0" width="50" height="22"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <text><![CDATA[Шифр]]></text>
+            </staticText>
+            <staticText>
+                <reportElement style="Head" mode="Opaque" backcolor="#E8E2D4" x="50" y="0" width="160" height="22"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <text><![CDATA[Название]]></text>
+            </staticText>
+            <staticText>
+                <reportElement style="Head" mode="Opaque" backcolor="#E8E2D4" x="210" y="0" width="120" height="22"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <text><![CDATA[Автор]]></text>
+            </staticText>
+            <staticText>
+                <reportElement style="Head" mode="Opaque" backcolor="#E8E2D4" x="330" y="0" width="35" height="22"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <text><![CDATA[Год]]></text>
+            </staticText>
+            <staticText>
+                <reportElement style="Head" mode="Opaque" backcolor="#E8E2D4" x="365" y="0" width="90" height="22"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <text><![CDATA[Жанр]]></text>
+            </staticText>
+            <staticText>
+                <reportElement style="Head" mode="Opaque" backcolor="#E8E2D4" x="455" y="0" width="35" height="22"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <text><![CDATA[Всего]]></text>
+            </staticText>
+            <staticText>
+                <reportElement style="Head" mode="Opaque" backcolor="#E8E2D4" x="490" y="0" width="35" height="22"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <text><![CDATA[Своб.]]></text>
+            </staticText>
+            <staticText>
+                <reportElement style="Head" mode="Opaque" backcolor="#E8E2D4" x="525" y="0" width="30" height="22"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <text><![CDATA[Выд.]]></text>
+            </staticText>
         </band>
     </columnHeader>
 
     <detail>
-        <band height="15">
-            <textField><reportElement x="0" y="0" width="60" height="15"/><box><pen lineWidth="0.5"/></box><textElement><font fontName="DejaVu Sans" size="8"/></textElement><textFieldExpression><![CDATA[$F{cipher}]]></textFieldExpression></textField>
-            <textField><reportElement x="60" y="0" width="180" height="15"/><box><pen lineWidth="0.5"/></box><textElement><font fontName="DejaVu Sans" size="8"/></textElement><textFieldExpression><![CDATA[$F{title}]]></textFieldExpression></textField>
-            <textField><reportElement x="240" y="0" width="130" height="15"/><box><pen lineWidth="0.5"/></box><textElement><font fontName="DejaVu Sans" size="8"/></textElement><textFieldExpression><![CDATA[$F{author}]]></textFieldExpression></textField>
-            <textField><reportElement x="370" y="0" width="50" height="15"/><box><pen lineWidth="0.5"/></box><textElement textAlignment="Center"><font fontName="DejaVu Sans" size="8"/></textElement><textFieldExpression><![CDATA[$F{year}]]></textFieldExpression></textField>
-            <textField><reportElement x="420" y="0" width="75" height="15"/><box><pen lineWidth="0.5"/></box><textElement><font fontName="DejaVu Sans" size="8"/></textElement><textFieldExpression><![CDATA[$F{genre}]]></textFieldExpression></textField>
-            <textField><reportElement x="495" y="0" width="60" height="15"/><box><pen lineWidth="0.5"/></box><textElement textAlignment="Center"><font fontName="DejaVu Sans" size="8"/></textElement><textFieldExpression><![CDATA[$F{status}]]></textFieldExpression></textField>
+        <band height="16">
+            <textField isBlankWhenNull="true">
+                <reportElement style="Base" x="0" y="0" width="50" height="16"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{cipher}]]></textFieldExpression>
+            </textField>
+            <textField isBlankWhenNull="true" textAdjust="StretchHeight">
+                <reportElement style="Base" x="50" y="0" width="160" height="16"/>
+                <textElement verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{title}]]></textFieldExpression>
+            </textField>
+            <textField isBlankWhenNull="true" textAdjust="StretchHeight">
+                <reportElement style="Base" x="210" y="0" width="120" height="16"/>
+                <textElement verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{author}]]></textFieldExpression>
+            </textField>
+            <textField isBlankWhenNull="true">
+                <reportElement style="Base" x="330" y="0" width="35" height="16"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{year}]]></textFieldExpression>
+            </textField>
+            <textField isBlankWhenNull="true" textAdjust="StretchHeight">
+                <reportElement style="Base" x="365" y="0" width="90" height="16"/>
+                <textElement verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{genre}]]></textFieldExpression>
+            </textField>
+            <textField>
+                <reportElement style="Base" x="455" y="0" width="35" height="16"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{totalCopies}]]></textFieldExpression>
+            </textField>
+            <textField>
+                <reportElement style="Base" x="490" y="0" width="35" height="16"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{availableCopies}]]></textFieldExpression>
+            </textField>
+            <textField>
+                <reportElement style="Base" x="525" y="0" width="30" height="16"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{issuedCopies}]]></textFieldExpression>
+            </textField>
         </band>
     </detail>
+
+    <summary>
+        <band height="42">
+            <textField>
+                <reportElement style="Total" x="0" y="4" width="555" height="16"/>
+                <textFieldExpression><![CDATA["Наименований: " + ($V{Titles} == null ? 0 : $V{Titles}) + "    Всего экземпляров: " + ($V{TotalCopies} == null ? 0 : $V{TotalCopies})]]></textFieldExpression>
+            </textField>
+            <textField>
+                <reportElement style="Base" x="0" y="20" width="555" height="16"/>
+                <textFieldExpression><![CDATA["Свободно: " + ($V{AvailableCopies} == null ? 0 : $V{AvailableCopies}) + "    Выдано: " + ($V{IssuedCopies} == null ? 0 : $V{IssuedCopies})]]></textFieldExpression>
+            </textField>
+        </band>
+    </summary>
 </jasperReport>

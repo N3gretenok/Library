@@ -3,6 +3,10 @@
   <component name="AdditionalModuleElements">
     <content url="file://$MODULE_DIR$">
       <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
+      <excludeFolder url="file://$MODULE_DIR$/src/library/app/gui/MatrixDialog.java" />
+      <excludeFolder url="file://$MODULE_DIR$/src/library/app/threads/MatrixMultiplier.java" />
+      <excludeFolder url="file://$MODULE_DIR$/src/library/app/gui/IssueBookDialog.java" />
+      <excludeFolder url="file://$MODULE_DIR$/src/library/app/reports/ReportManager.java" />
     </content>
   </component>
 </module>

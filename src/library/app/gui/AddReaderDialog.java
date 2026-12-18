@@ -1,72 +1,122 @@
 package library.app.gui;
 
+import library.app.exceptions.InvalidDataException;
 import library.app.models.Reader;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 
 import javax.swing.*;
 import java.awt.*;
 
 public class AddReaderDialog extends JDialog {
-    private JTextField cardNumberField;
-    private JTextField nameField;
-    private JTextField surnameField;
+
+    private static final Logger log = LogManager.getLogger(AddReaderDialog.class);
+
+    private final JTextField cardField = new JTextField(20);
+    private final JTextField nameField = new JTextField(20);
+    private final JTextField surnameField = new JTextField(20);
+
     private Reader createdReader;
 
     public AddReaderDialog(JFrame owner) {
-        super(owner, "Зарегистрировать читателя", true);
-        setSize(400, 220);
-        setLocationRelativeTo(owner);
-        setLayout(new GridLayout(4, 2, 5, 5));
+        super(owner, "Регистрация читателя", true);
+        setLayout(new BorderLayout(8, 8));
 
-        add(new JLabel("Номер студенческого билета:"));
-        cardNumberField = new JTextField();
-        add(cardNumberField);
+        JPanel formPanel = new JPanel(new GridBagLayout());
+        formPanel.setBorder(BorderFactory.createEmptyBorder(12, 12, 4, 12));
+        GridBagConstraints gbc = new GridBagConstraints();
+        gbc.insets = new Insets(4, 4, 4, 4);
+        gbc.anchor = GridBagConstraints.WEST;
 
-        add(new JLabel("Имя:"));
-        nameField = new JTextField();
-        add(nameField);
+        addRow(formPanel, gbc, 0, "Номер билета:", cardField);
+        addRow(formPanel, gbc, 1, "Имя:", nameField);
+        addRow(formPanel, gbc, 2, "Фамилия:", surnameField);
 
-        add(new JLabel("Фамилия:"));
-        surnameField = new JTextField();
-        add(surnameField);
+        JLabel hint = new JLabel("Номер билета — только цифры, не менее 3 символов");
+        hint.setFont(hint.getFont().deriveFont(Font.ITALIC, 11f));
+        gbc.gridx = 1;
+        gbc.gridy = 3;
+        gbc.weightx = 1;
+        gbc.fill = GridBagConstraints.HORIZONTAL;
+        formPanel.add(hint, gbc);
 
-        JButton okButton = new JButton("Зарегистрировать");
+        add(formPanel, BorderLayout.CENTER);
+
+        JButton saveButton = new JButton("Сохранить");
         JButton cancelButton = new JButton("Отмена");
+        saveButton.addActionListener(e -> onSave());
+        cancelButton.addActionListener(e -> onCancel());
 
-        okButton.addActionListener(e -> onOk());
-        cancelButton.addActionListener(e -> dispose());
-
-        JPanel buttonPanel = new JPanel();
-        buttonPanel.add(okButton);
+        JPanel buttonPanel = new JPanel(new FlowLayout(FlowLayout.RIGHT, 8, 8));
+        buttonPanel.add(saveButton);
         buttonPanel.add(cancelButton);
-        add(buttonPanel);
-        add(new JLabel());
+        add(buttonPanel, BorderLayout.SOUTH);
+
+        getRootPane().setDefaultButton(saveButton);
+        getRootPane().registerKeyboardAction(e -> onCancel(),
+                KeyStroke.getKeyStroke("ESCAPE"), JComponent.WHEN_IN_FOCUSED_WINDOW);
+
+        setDefaultCloseOperation(DISPOSE_ON_CLOSE);
+        pack();
+        setMinimumSize(getSize());
+        setLocationRelativeTo(owner);
+        log.debug("Экранная форма регистрации читателя построена");
     }
 
-    private void onOk() {
+    private void addRow(JPanel panel, GridBagConstraints gbc, int row, String label, JTextField field) {
+        gbc.gridx = 0;
+        gbc.gridy = row;
+        gbc.weightx = 0;
+        gbc.fill = GridBagConstraints.NONE;
+        panel.add(new JLabel(label), gbc);
+
+        gbc.gridx = 1;
+        gbc.weightx = 1;
+        gbc.fill = GridBagConstraints.HORIZONTAL;
+        panel.add(field, gbc);
+    }
+
+    private void onSave() {
+        String cardNumber = cardField.getText().trim();
+        String name = nameField.getText().trim();
+        String surname = surnameField.getText().trim();
+
+        Reader reader = new Reader(cardNumber, name, surname);
         try {
-            String cardNumber = cardNumberField.getText().trim();
-            String name = nameField.getText().trim();
-            String surname = surnameField.getText().trim();
+            BookValidator.validateReader(reader);
+        } catch (InvalidDataException ex) {
+            log.warn("Регистрация читателя отклонена: поле={}, {}",
+                    ex.getFieldName(), ex.getMessage());
+            showWarning(ex.getMessage(), fieldByName(ex.getFieldName()));
+            return;
+        }
 
-            if (cardNumber.isEmpty()) {
-                JOptionPane.showMessageDialog(this,
-                        "Введите номер студенческого билета!",
-                        "Ошибка", JOptionPane.WARNING_MESSAGE);
-                return;
-            }
-            if (name.isEmpty() || surname.isEmpty()) {
-                JOptionPane.showMessageDialog(this,
-                        "Заполните имя и фамилию!",
-                        "Ошибка", JOptionPane.WARNING_MESSAGE);
-                return;
-            }
+        createdReader = reader;
+        log.info("Читатель подготовлен к регистрации: билет={}", cardNumber);
+        dispose();
+    }
 
-            createdReader = new Reader(cardNumber, name, surname);
-            dispose();
-        } catch (Exception ex) {
-            JOptionPane.showMessageDialog(this,
-                    "Ошибка: " + ex.getMessage(),
-                    "Ошибка", JOptionPane.ERROR_MESSAGE);
+    private void onCancel() {
+        log.debug("Пользователь отказался от регистрации читателя");
+        createdReader = null;
+        dispose();
+    }
+
+    private JTextField fieldByName(String name) {
+        switch (name) {
+            case "studentCardNumber": return cardField;
+            case "name": return nameField;
+            case "surname": return surnameField;
+            default: return null;
+        }
+    }
+
+    private void showWarning(String message, JTextField field) {
+        JOptionPane.showMessageDialog(this, message,
+                "Некорректные данные", JOptionPane.WARNING_MESSAGE);
+        if (field != null) {
+            field.requestFocusInWindow();
+            field.selectAll();
         }
     }
 

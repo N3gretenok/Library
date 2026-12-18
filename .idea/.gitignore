@@ -1,3 +1,16 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+# Maven
+target/
+# Compiled files
+*.class
+# Logs
+*.log
+# OS files
+.DS_Store
+Thumbs.db
 # Default ignored files
 /shelf/
 /workspace.xml

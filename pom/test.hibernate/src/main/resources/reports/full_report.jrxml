@@ -2,103 +2,96 @@
 <jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports"
               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
               xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd"
-              name="full_report"
-              pageWidth="595" pageHeight="842" columnWidth="555"
-              leftMargin="20" rightMargin="20" topMargin="30" bottomMargin="30"
-              whenNoDataType="AllSectionsNoDetail">
+              name="full_report" pageWidth="595" pageHeight="842" columnWidth="555"
+              leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20">
 
-    <parameter name="libraryName" class="java.lang.String"/>
-    <parameter name="reportDate" class="java.lang.String"/>
-    <parameter name="totalBooks" class="java.lang.Integer"/>
-    <parameter name="availableBooks" class="java.lang.Integer"/>
-    <parameter name="issuedBooks" class="java.lang.Integer"/>
-    <parameter name="totalReaders" class="java.lang.Integer"/>
-    <parameter name="totalBooksIssued" class="java.lang.Integer"/>
-    <parameter name="booksSubreport" class="net.sf.jasperreports.engine.JasperReport"/>
-    <parameter name="readersSubreport" class="net.sf.jasperreports.engine.JasperReport"/>
-    <parameter name="booksDataSource" class="net.sf.jasperreports.engine.JRDataSource"/>
-    <parameter name="readersDataSource" class="net.sf.jasperreports.engine.JRDataSource"/>
+    <style name="Base" isDefault="true" fontName="LibrarySans" fontSize="10"/>
+    <style name="Title" style="Base" fontSize="16" isBold="true"/>
+    <style name="Subtitle" style="Base" fontSize="12" isBold="true"/>
+    <style name="Section" style="Base" fontSize="11" isBold="true"/>
+    <style name="Small" style="Base" fontSize="9"/>
+
+    <parameter name="LibraryName" class="java.lang.String"/>
+    <parameter name="GeneratedAt" class="java.lang.String"/>
+    <parameter name="Titles" class="java.lang.Integer"/>
+    <parameter name="TotalCopies" class="java.lang.Integer"/>
+    <parameter name="AvailableCopies" class="java.lang.Integer"/>
+    <parameter name="IssuedCopies" class="java.lang.Integer"/>
+    <parameter name="IssuedPercent" class="java.lang.Integer"/>
+    <parameter name="ReadersCount" class="java.lang.Integer"/>
+    <parameter name="ReadersWithBooks" class="java.lang.Integer"/>
+    <parameter name="BorrowedByReaders" class="java.lang.Integer"/>
+    <parameter name="BooksDataSource" class="net.sf.jasperreports.engine.JRDataSource"/>
+    <parameter name="ReadersDataSource" class="net.sf.jasperreports.engine.JRDataSource"/>
+    <parameter name="BooksSubreport" class="net.sf.jasperreports.engine.JasperReport"/>
+    <parameter name="ReadersSubreport" class="net.sf.jasperreports.engine.JasperReport"/>
 
     <title>
-        <band height="150">
+        <band height="116">
+            <textField>
+                <reportElement style="Title" x="0" y="0" width="555" height="26"/>
+                <textElement textAlignment="Center"/>
+                <textFieldExpression><![CDATA["Полный отчёт по библиотеке"]]></textFieldExpression>
+            </textField>
+            <textField isBlankWhenNull="true">
+                <reportElement style="Subtitle" x="0" y="26" width="555" height="18"/>
+                <textElement textAlignment="Center"/>
+                <textFieldExpression><![CDATA[$P{LibraryName}]]></textFieldExpression>
+            </textField>
+            <textField isBlankWhenNull="true">
+                <reportElement style="Small" x="0" y="44" width="555" height="16"/>
+                <textElement textAlignment="Center"/>
+                <textFieldExpression><![CDATA["Дата формирования: " + $P{GeneratedAt}]]></textFieldExpression>
+            </textField>
             <staticText>
-                <reportElement x="0" y="10" width="555" height="30"/>
-                <textElement textAlignment="Center"><font fontName="DejaVu Sans" size="20" isBold="true"/></textElement>
-                <text><![CDATA[Полный отчёт по библиотеке]]></text>
+                <reportElement style="Section" x="0" y="64" width="555" height="16"/>
+                <text><![CDATA[Сводная статистика]]></text>
             </staticText>
             <textField>
-                <reportElement x="0" y="45" width="555" height="20"/>
-                <textElement textAlignment="Center"><font fontName="DejaVu Sans" size="14" isBold="true"/></textElement>
-                <textFieldExpression><![CDATA[$P{libraryName}]]></textFieldExpression>
+                <reportElement style="Base" x="0" y="80" width="555" height="16"/>
+                <textFieldExpression><![CDATA["Наименований: " + $P{Titles} + "    Экземпляров: " + $P{TotalCopies} + "    Свободно: " + $P{AvailableCopies} + "    Выдано: " + $P{IssuedCopies} + " (" + $P{IssuedPercent} + "%)"]]></textFieldExpression>
             </textField>
             <textField>
-                <reportElement x="0" y="68" width="555" height="20"/>
-                <textElement textAlignment="Center"><font fontName="DejaVu Sans" size="11"/></textElement>
-                <textFieldExpression><![CDATA["Дата формирования: " + $P{reportDate}]]></textFieldExpression>
+                <reportElement style="Base" x="0" y="96" width="555" height="16"/>
+                <textFieldExpression><![CDATA["Читателей: " + $P{ReadersCount} + "    С книгами: " + $P{ReadersWithBooks} + "    Книг на руках: " + $P{BorrowedByReaders}]]></textFieldExpression>
             </textField>
-            <line><reportElement x="0" y="95" width="555" height="1"/></line>
-
-            <staticText>
-                <reportElement x="0" y="100" width="555" height="15"/>
-                <textElement><font fontName="DejaVu Sans" size="11" isBold="true"/></textElement>
-                <text><![CDATA[Сводная статистика:]]></text>
-            </staticText>
-            <textField>
-                <reportElement x="0" y="118" width="270" height="15"/>
-                <textElement><font fontName="DejaVu Sans" size="10"/></textElement>
-                <textFieldExpression><![CDATA["Книг всего: " + $P{totalBooks} + "  (свободно: " + $P{availableBooks} + ", выдано: " + $P{issuedBooks} + ")"]]></textFieldExpression>
-            </textField>
-            <textField>
-                <reportElement x="280" y="118" width="275" height="15"/>
-                <textElement><font fontName="DejaVu Sans" size="10"/></textElement>
-                <textFieldExpression><![CDATA["Читателей: " + $P{totalReaders} + "  (книг на руках: " + $P{totalBooksIssued} + ")"]]></textFieldExpression>
-            </textField>
-            <line><reportElement x="0" y="145" width="555" height="1"/></line>
         </band>
     </title>
 
     <detail>
-        <band height="280">
+        <band height="82">
             <staticText>
-                <reportElement x="0" y="0" width="555" height="20"/>
-                <textElement><font fontName="DejaVu Sans" size="13" isBold="true"/></textElement>
+                <reportElement style="Section" x="0" y="0" width="555" height="20"/>
                 <text><![CDATA[КАТАЛОГ КНИГ]]></text>
             </staticText>
             <subreport>
-                <reportElement x="0" y="25" width="555" height="250"/>
-                <dataSourceExpression><![CDATA[$P{booksDataSource}]]></dataSourceExpression>
-                <subreportExpression><![CDATA[$P{booksSubreport}]]></subreportExpression>
+                <reportElement x="0" y="22" width="555" height="60"/>
+                <dataSourceExpression><![CDATA[$P{BooksDataSource}]]></dataSourceExpression>
+                <subreportExpression><![CDATA[$P{BooksSubreport}]]></subreportExpression>
             </subreport>
         </band>
     </detail>
 
     <pageFooter>
-        <band height="30">
-            <line><reportElement x="0" y="5" width="555" height="1"/></line>
+        <band height="20">
             <textField>
-                <reportElement x="0" y="10" width="270" height="15"/>
-                <textElement><font fontName="DejaVu Sans" size="9"/></textElement>
-                <textFieldExpression><![CDATA["Отчёт сформирован системой «Управление библиотекой»"]]></textFieldExpression>
-            </textField>
-            <textField evaluationTime="Report">
-                <reportElement x="455" y="10" width="100" height="15"/>
-                <textElement textAlignment="Right"><font fontName="DejaVu Sans" size="9"/></textElement>
+                <reportElement style="Small" x="0" y="0" width="555" height="20"/>
+                <textElement textAlignment="Center"/>
                 <textFieldExpression><![CDATA["Страница " + $V{PAGE_NUMBER}]]></textFieldExpression>
             </textField>
         </band>
     </pageFooter>
 
     <summary>
-        <band height="280">
+        <band height="82">
             <staticText>
-                <reportElement x="0" y="0" width="555" height="20"/>
-                <textElement><font fontName="DejaVu Sans" size="13" isBold="true"/></textElement>
-                <text><![CDATA[СПИСОК ЧИТАТЕЛЕЙ]]></text>
+                <reportElement style="Section" x="0" y="0" width="555" height="20"/>
+                <text><![CDATA[ЧИТАТЕЛИ]]></text>
             </staticText>
             <subreport>
-                <reportElement x="0" y="25" width="555" height="250"/>
-                <dataSourceExpression><![CDATA[$P{readersDataSource}]]></dataSourceExpression>
-                <subreportExpression><![CDATA[$P{readersSubreport}]]></subreportExpression>
+                <reportElement x="0" y="22" width="555" height="60"/>
+                <dataSourceExpression><![CDATA[$P{ReadersDataSource}]]></dataSourceExpression>
+                <subreportExpression><![CDATA[$P{ReadersSubreport}]]></subreportExpression>
             </subreport>
         </band>
     </summary>
