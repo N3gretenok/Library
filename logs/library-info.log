@@ -1,0 +1,569 @@
+2026-12-12T19:19:50,173  INFO main Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-12T19:20:06,371  INFO main HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-12T19:20:34,129  INFO main HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-12T19:21:59,442  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-12T19:21:59,445  INFO AWT-EventQueue-0 LibraryApp:show:94 - Запуск приложения «Управление библиотекой»
+2026-12-12T19:22:02,041  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-12T19:22:02,380  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 200
+2026-12-12T19:22:02,381  INFO AWT-EventQueue-0 LibraryApp:done:1268 - Таблица читателей обновлена, загружено записей 21
+2026-12-12T19:22:06,081  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-12T19:22:06,089  INFO AWT-EventQueue-0 LibraryApp:windowClosing:112 - Пользователь закрыл приложение, выполняется освобождение ресурсов
+2026-12-12T19:26:50,388  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-12T19:26:50,391  INFO AWT-EventQueue-0 LibraryApp:show:94 - Запуск приложения «Управление библиотекой»
+2026-12-12T19:26:52,655  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-12T19:26:52,943  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 200
+2026-12-12T19:26:52,945  INFO AWT-EventQueue-0 LibraryApp:done:1268 - Таблица читателей обновлена, загружено записей 21
+2026-12-12T19:26:55,697  INFO AWT-EventQueue-0 LibraryApp:onAddBook:468 - Пользователь открыл диалог добавления книги
+2026-12-12T19:27:30,786  INFO AWT-EventQueue-0 AddBookDialog:onSave:101 - Книга подготовлена к добавлению: шифр=К-001
+2026-12-12T19:27:30,942  INFO AWT-EventQueue-0 Library:addBook:45 - Пополнен запас книги К-001: всего экземпляров 7, доступно 7
+2026-12-12T19:27:30,942  INFO AWT-EventQueue-0 LibraryApp:onResetFilters:1077 - Фильтры и поиск сброшены
+2026-12-12T19:27:30,982  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 200
+2026-12-12T19:27:30,982  INFO AWT-EventQueue-0 LibraryApp:lambda$onAddBook$0:481 - Книга добавлена пользователем: шифр=К-001
+2026-12-12T19:27:39,590  WARN AWT-EventQueue-0 LibraryApp:onDeleteBook:381 - Списание отклонено: пользователь не выбрал строку в таблице книг
+2026-12-12T19:27:46,538  INFO AWT-EventQueue-0 Library:removeBookCopy:170 - Списан экземпляр книги К-001: осталось 6 экз., свободно 6
+2026-12-12T19:27:46,577  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 200
+2026-12-12T19:28:00,609  INFO AWT-EventQueue-0 LibraryApp:onGenerateReport:1294 - Пользователь отменил формирование отчёта
+2026-12-12T19:28:01,411  INFO AWT-EventQueue-0 LibraryApp:onAddBook:468 - Пользователь открыл диалог добавления книги
+2026-12-12T19:28:14,010  INFO AWT-EventQueue-0 LibraryApp:onSearch:1188 - Поиск книг: поле=Шифр, запрос='34', найдено 3 из 200
+2026-12-12T19:28:32,160  INFO AWT-EventQueue-0 LibraryApp:onDeleteBook:430 - Пользователь отменил списание книги К-0034
+2026-12-12T19:28:36,688  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-12T19:28:36,695  INFO AWT-EventQueue-0 LibraryApp:windowClosing:112 - Пользователь закрыл приложение, выполняется освобождение ресурсов
+2026-12-12T19:32:19,209  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-12T19:32:19,212  INFO AWT-EventQueue-0 LibraryApp:show:94 - Запуск приложения «Управление библиотекой»
+2026-12-12T19:32:21,550  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-12T19:32:21,847  INFO AWT-EventQueue-0 LibraryApp:done:1268 - Таблица читателей обновлена, загружено записей 21
+2026-12-12T19:32:21,852  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 200
+2026-12-12T19:32:24,663  INFO AWT-EventQueue-0 LibraryApp:onAddReader:568 - Пользователь открыл диалог регистрации читателя
+2026-12-12T19:32:36,373  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-12T19:32:36,377  INFO AWT-EventQueue-0 LibraryApp:windowClosing:112 - Пользователь закрыл приложение, выполняется освобождение ресурсов
+2026-12-12T19:33:08,370  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-12T19:33:08,372  INFO AWT-EventQueue-0 LibraryApp:show:94 - Запуск приложения «Управление библиотекой»
+2026-12-12T19:33:10,462  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-12T19:33:10,743  INFO AWT-EventQueue-0 LibraryApp:done:1268 - Таблица читателей обновлена, загружено записей 21
+2026-12-12T19:33:10,753  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 200
+2026-12-12T19:33:11,274  INFO AWT-EventQueue-0 LibraryApp:openBookOperation:507 - Пользователь запросил выдачу книги
+2026-12-12T19:33:17,036  WARN AWT-EventQueue-0 BookOperationDialog:onOk:220 - Операция отклонена: не заполнены номер билета или шифр
+2026-12-12T19:33:23,294  INFO AWT-EventQueue-0 BookOperationDialog:onOk:229 - Пользователь подтвердил выдачу: билет=531404, шифр=К-011
+2026-12-12T19:33:23,451  INFO AWT-EventQueue-0 Library:issueBook:220 - Книга выдана: шифр=К-011, билет=531404, свободно 5 из 6
+2026-12-12T19:33:23,488  INFO AWT-EventQueue-0 LibraryApp:done:1268 - Таблица читателей обновлена, загружено записей 21
+2026-12-12T19:33:25,270  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 200
+2026-12-12T19:33:29,398  INFO AWT-EventQueue-0 LibraryApp:openBookOperation:507 - Пользователь запросил выдачу книги
+2026-12-12T19:33:39,437  INFO AWT-EventQueue-0 LibraryApp:done:526 - Пользователь отменил операцию
+2026-12-12T19:33:41,682  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-12T19:33:41,688  INFO AWT-EventQueue-0 LibraryApp:windowClosing:112 - Пользователь закрыл приложение, выполняется освобождение ресурсов
+2026-12-12T19:35:41,562  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-12T19:35:41,566  INFO AWT-EventQueue-0 LibraryApp:show:94 - Запуск приложения «Управление библиотекой»
+2026-12-12T19:35:43,445  INFO AWT-EventQueue-0 LibraryApp:onAddBook:468 - Пользователь открыл диалог добавления книги
+2026-12-12T19:35:43,894  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-12T19:35:44,201  INFO AWT-EventQueue-0 LibraryApp:done:1268 - Таблица читателей обновлена, загружено записей 21
+2026-12-12T19:35:44,207  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 200
+2026-12-12T19:36:14,685  INFO AWT-EventQueue-0 AddBookDialog:onSave:101 - Книга подготовлена к добавлению: шифр=К-001
+2026-12-12T19:36:14,795  INFO AWT-EventQueue-0 Library:addBook:45 - Пополнен запас книги К-001: всего экземпляров 7, доступно 7
+2026-12-12T19:36:14,796  INFO AWT-EventQueue-0 LibraryApp:onResetFilters:1077 - Фильтры и поиск сброшены
+2026-12-12T19:36:14,836  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 200
+2026-12-12T19:36:14,837  INFO AWT-EventQueue-0 LibraryApp:lambda$onAddBook$0:481 - Книга добавлена пользователем: шифр=К-001
+2026-12-12T19:36:28,944  INFO AWT-EventQueue-0 LibraryApp:onAddBook:468 - Пользователь открыл диалог добавления книги
+2026-12-12T19:36:49,398  WARN AWT-EventQueue-0 BookValidator:validateBook:42 - Проверка книги 'К-001' отклонена: жанр '21фвв' содержит цифры
+2026-12-12T19:36:49,400  WARN AWT-EventQueue-0 AddBookDialog:onSave:95 - Добавление книги отклонено: поле=genre, Поле "genre": название жанра не должно содержать цифр
+2026-12-12T19:36:55,329  INFO AWT-EventQueue-0 AddBookDialog:onSave:101 - Книга подготовлена к добавлению: шифр=К-001
+2026-12-12T19:36:55,353  INFO AWT-EventQueue-0 Library:addBook:45 - Пополнен запас книги К-001: всего экземпляров 8, доступно 8
+2026-12-12T19:36:55,354  INFO AWT-EventQueue-0 LibraryApp:onResetFilters:1077 - Фильтры и поиск сброшены
+2026-12-12T19:36:55,393  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 200
+2026-12-12T19:36:55,394  INFO AWT-EventQueue-0 LibraryApp:lambda$onAddBook$0:481 - Книга добавлена пользователем: шифр=К-001
+2026-12-12T19:37:01,985  INFO AWT-EventQueue-0 Library:removeBookCopy:170 - Списан экземпляр книги К-001: осталось 7 экз., свободно 7
+2026-12-12T19:37:02,024  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 200
+2026-12-12T19:37:08,256  INFO AWT-EventQueue-0 Library:removeBookCopy:170 - Списан экземпляр книги К-001: осталось 6 экз., свободно 6
+2026-12-12T19:37:08,296  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 200
+2026-12-12T19:44:51,169  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-12T19:44:51,172  INFO AWT-EventQueue-0 LibraryApp:show:94 - Запуск приложения «Управление библиотекой»
+2026-12-12T19:44:53,932  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-12T19:44:55,365  INFO AWT-EventQueue-0 LibraryApp:done:1268 - Таблица читателей обновлена, загружено записей 21
+2026-12-12T19:44:55,384  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 200
+2026-12-12T19:45:02,455  INFO AWT-EventQueue-0 LibraryApp:onAddBook:468 - Пользователь открыл диалог добавления книги
+2026-12-12T19:45:17,681  INFO AWT-EventQueue-0 AddBookDialog:onSave:101 - Книга подготовлена к добавлению: шифр=К-001
+2026-12-12T19:45:17,738  WARN AWT-EventQueue-0 Library:addBook:43 - Добавление отклонено: шифр 'К-001' закреплён за другой книгой «Война и мир»
+2026-12-12T19:45:17,745  WARN AWT-EventQueue-0 LibraryApp:onAddBook:486 - Данные книги отклонены: поле=cipher, Поле "cipher": шифр К-001 уже закреплён за книгой "Война и мир" (Лев Толстой, 1869). Для пополнения запаса укажите те же название, автора, год и жанр.
+2026-12-12T19:45:31,387  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-12T19:45:31,393  INFO AWT-EventQueue-0 LibraryApp:windowClosing:112 - Пользователь закрыл приложение, выполняется освобождение ресурсов
+2026-12-13T20:23:31,698  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-13T20:23:31,702  INFO AWT-EventQueue-0 LibraryApp:show:94 - Запуск приложения «Управление библиотекой»
+2026-12-13T20:23:34,494  INFO AWT-EventQueue-0 LibraryApp:onAddBook:468 - Пользователь открыл диалог добавления книги
+2026-12-13T20:23:34,925  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-13T20:23:35,265  INFO AWT-EventQueue-0 LibraryApp:done:1268 - Таблица читателей обновлена, загружено записей 21
+2026-12-13T20:23:35,271  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 200
+2026-12-13T20:23:48,156  INFO AWT-EventQueue-0 AddBookDialog:onSave:101 - Книга подготовлена к добавлению: шифр=К-001
+2026-12-13T20:23:48,228  WARN AWT-EventQueue-0 Library:addBook:43 - Добавление отклонено: шифр 'К-001' закреплён за другой книгой «Война и мир»
+2026-12-13T20:23:48,235  WARN AWT-EventQueue-0 LibraryApp:onAddBook:486 - Данные книги отклонены: поле=cipher, Поле "cipher": шифр К-001 уже закреплён за книгой "Война и мир" (Лев Толстой, 1869). Для пополнения запаса укажите те же название, автора, год и жанр.
+2026-12-13T20:24:03,860  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-13T20:24:03,887  INFO AWT-EventQueue-0 LibraryApp:windowClosing:112 - Пользователь закрыл приложение, выполняется освобождение ресурсов
+2026-12-14T05:55:11,424  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-14T05:55:11,427  INFO AWT-EventQueue-0 LibraryApp:show:94 - Запуск приложения «Управление библиотекой»
+2026-12-14T05:55:14,077  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-14T05:55:14,400  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 200
+2026-12-14T05:55:14,400  INFO AWT-EventQueue-0 LibraryApp:done:1268 - Таблица читателей обновлена, загружено записей 21
+2026-12-14T06:05:11,361  INFO AWT-EventQueue-0 LibraryApp:onSearch:1188 - Поиск книг: поле=Шифр, запрос='11', найдено 11 из 200
+2026-12-14T06:05:16,783  INFO AWT-EventQueue-0 LibraryApp:onSearch:1188 - Поиск книг: поле=Шифр, запрос='11', найдено 11 из 200
+2026-12-14T06:05:48,888  INFO AWT-EventQueue-0 LibraryApp:onFilterChanged:903 - Фильтры применены: жанр=Детектив, статус=Все, год от  до , читатели=Все
+2026-12-14T06:08:35,774  INFO AWT-EventQueue-0 LibraryApp:onAddBook:468 - Пользователь открыл диалог добавления книги
+2026-12-14T06:10:47,485  INFO AWT-EventQueue-0 AddBookDialog:onSave:101 - Книга подготовлена к добавлению: шифр=К-1111
+2026-12-14T06:10:47,573  INFO AWT-EventQueue-0 Library:addBook:68 - Книга добавлена в каталог: шифр=К-1111, название=451 градус по Фаренгейту, экземпляров 1
+2026-12-14T06:10:47,579  INFO AWT-EventQueue-0 LibraryApp:onResetFilters:1077 - Фильтры и поиск сброшены
+2026-12-14T06:10:47,626  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 201
+2026-12-14T06:10:47,626  INFO AWT-EventQueue-0 LibraryApp:lambda$onAddBook$0:481 - Книга добавлена пользователем: шифр=К-1111
+2026-12-14T06:11:58,469  INFO AWT-EventQueue-0 LibraryApp:onAddReader:568 - Пользователь открыл диалог регистрации читателя
+2026-12-14T06:13:00,066  INFO AWT-EventQueue-0 AddReaderDialog:onSave:95 - Читатель подготовлен к регистрации: билет=531488
+2026-12-14T06:13:00,122  INFO AWT-EventQueue-0 Library:addReader:325 - Читатель зарегистрирован: билет=531488, Иванов Иван
+2026-12-14T06:13:00,123  INFO AWT-EventQueue-0 LibraryApp:onResetFilters:1077 - Фильтры и поиск сброшены
+2026-12-14T06:13:00,163  INFO AWT-EventQueue-0 LibraryApp:done:1268 - Таблица читателей обновлена, загружено записей 22
+2026-12-14T06:13:00,164  INFO AWT-EventQueue-0 LibraryApp:lambda$onAddReader$0:581 - Читатель зарегистрирован пользователем: билет=531488
+2026-12-14T06:13:50,685  INFO AWT-EventQueue-0 LibraryApp:openBookOperation:507 - Пользователь запросил выдачу книги
+2026-12-14T06:14:21,535  INFO AWT-EventQueue-0 BookOperationDialog:onOk:229 - Пользователь подтвердил выдачу: билет=531402, шифр=К-003
+2026-12-14T06:14:21,605  INFO AWT-EventQueue-0 Library:issueBook:241 - Книга выдана: шифр=К-003, билет=531402, свободно 4 из 5
+2026-12-14T06:14:21,640  INFO AWT-EventQueue-0 LibraryApp:done:1268 - Таблица читателей обновлена, загружено записей 22
+2026-12-14T06:14:22,706  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 201
+2026-12-14T06:14:24,511  INFO AWT-EventQueue-0 LibraryApp:openBookOperation:507 - Пользователь запросил выдачу книги
+2026-12-14T06:15:36,376  INFO AWT-EventQueue-0 BookOperationDialog:onOk:229 - Пользователь подтвердил выдачу: билет=531405, шифр=К-001
+2026-12-14T06:15:36,409  INFO AWT-EventQueue-0 Library:issueBook:241 - Книга выдана: шифр=К-001, билет=531405, свободно 5 из 6
+2026-12-14T06:15:36,451  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 201
+2026-12-14T06:15:36,451  INFO AWT-EventQueue-0 LibraryApp:done:1268 - Таблица читателей обновлена, загружено записей 22
+2026-12-14T06:15:38,974  INFO AWT-EventQueue-0 LibraryApp:openBookOperation:507 - Пользователь запросил возврат книги
+2026-12-14T06:15:51,062  WARN AWT-EventQueue-0 BookOperationDialog:onOk:220 - Операция отклонена: не заполнены номер билета или шифр
+2026-12-14T06:16:45,732  INFO AWT-EventQueue-0 BookOperationDialog:onOk:229 - Пользователь подтвердил возврат: билет=531405, шифр=К-001
+2026-12-14T06:16:45,763  INFO AWT-EventQueue-0 Library:returnBook:293 - Книга возвращена: шифр=К-001, билет=531405, свободно 6 из 6
+2026-12-14T06:16:45,799  INFO AWT-EventQueue-0 LibraryApp:done:1268 - Таблица читателей обновлена, загружено записей 22
+2026-12-14T06:16:47,132  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 201
+2026-12-14T06:17:35,342  WARN AWT-EventQueue-0 LibraryApp:onShowReaderBooks:1433 - Просмотр книг отклонён: пользователь не выбрал строку в таблице читателей
+2026-12-14T06:17:45,700  WARN AWT-EventQueue-0 LibraryApp:onShowReaderBooks:1433 - Просмотр книг отклонён: пользователь не выбрал строку в таблице читателей
+2026-12-14T06:17:50,539  INFO AWT-EventQueue-0 LibraryApp:onShowReaderBooks:1444 - Пользователь запросил книги читателя 531402
+2026-12-14T06:17:50,545  INFO AWT-EventQueue-0 Library:getReaderBooks:411 - У читателя '531402' книг на руках: 2
+2026-12-14T06:20:03,062  INFO AWT-EventQueue-0 Library:removeBookCopy:191 - Списан экземпляр книги К-199: осталось 4 экз., свободно 4
+2026-12-14T06:20:03,105  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 201
+2026-12-14T06:21:38,036  INFO AWT-EventQueue-0 LibraryApp:onChangeBookCipher:848 - Пользователь отменил смену шифра книги К-199
+2026-12-14T06:23:16,116  INFO AWT-EventQueue-0 LibraryApp:onGenerateReport:1317 - Пользователь отменил сохранение отчёта
+2026-12-14T06:31:16,256  INFO AWT-EventQueue-0 LibraryApp:onSearch:1188 - Поиск книг: поле=Шифр, запрос='1000', найдено 0 из 201
+2026-12-14T06:31:16,257  WARN AWT-EventQueue-0 LibraryApp:onSearch:1191 - Поиск не дал результатов: поле=Шифр, запрос='1000'
+2026-12-14T06:31:27,318  INFO AWT-EventQueue-0 LibraryApp:onResetAll:1054 - Сброшены поиск, фильтры и сортировка
+2026-12-14T06:31:34,021  INFO AWT-EventQueue-0 LibraryApp:onAddBook:468 - Пользователь открыл диалог добавления книги
+2026-12-14T06:31:47,090  WARN AWT-EventQueue-0 BookValidator:validateBook:37 - Проверка книги '12' отклонена: автор '123123123' не содержит букв
+2026-12-14T06:31:47,091  WARN AWT-EventQueue-0 AddBookDialog:onSave:95 - Добавление книги отклонено: поле=author, Поле "author": имя автора должно содержать хотя бы одну букву
+2026-12-14T06:32:00,046  WARN AWT-EventQueue-0 BookValidator:validateBook:42 - Проверка книги '12' отклонена: жанр '1' содержит цифры
+2026-12-14T06:32:00,046  WARN AWT-EventQueue-0 AddBookDialog:onSave:95 - Добавление книги отклонено: поле=genre, Поле "genre": название жанра не должно содержать цифр
+2026-12-14T06:32:13,177  WARN AWT-EventQueue-0 BookValidator:validateBook:58 - Проверка книги '12' отклонена: год 11 вне диапазона 1800-2026
+2026-12-14T06:32:13,178  WARN AWT-EventQueue-0 AddBookDialog:onSave:95 - Добавление книги отклонено: поле=year, Поле "year": год издания должен быть в диапазоне 1800–2026
+2026-12-14T06:33:43,949  INFO AWT-EventQueue-0 LibraryApp:onDeleteBook:430 - Пользователь отменил списание книги К-199
+2026-12-14T06:33:45,768  INFO AWT-EventQueue-0 LibraryApp:openBookOperation:507 - Пользователь запросил возврат книги
+2026-12-14T06:33:51,790  WARN AWT-EventQueue-0 BookOperationDialog:onOk:220 - Операция отклонена: не заполнены номер билета или шифр
+2026-12-14T06:34:06,877  INFO AWT-EventQueue-0 BookOperationDialog:onOk:229 - Пользователь подтвердил возврат: билет=531404, шифр=К-012
+2026-12-14T06:34:06,898  WARN AWT-EventQueue-0 Library:returnBook:283 - Возврат отклонён: книга 'К-012' не закреплена за читателем '531404'
+2026-12-14T06:34:06,903  WARN AWT-EventQueue-0 LibraryApp:performBookOperation:556 - Операция отклонена: У этого читателя нет данной книги.
+2026-12-14T06:35:01,492  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-14T06:35:01,500  INFO AWT-EventQueue-0 LibraryApp:windowClosing:112 - Пользователь закрыл приложение, выполняется освобождение ресурсов
+2026-12-14T06:48:49,449  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-14T06:48:49,451  INFO AWT-EventQueue-0 LibraryApp:show:94 - Запуск приложения «Управление библиотекой»
+2026-12-14T06:48:51,343  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-14T06:48:51,620  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 201
+2026-12-14T06:48:51,620  INFO AWT-EventQueue-0 LibraryApp:done:1268 - Таблица читателей обновлена, загружено записей 22
+2026-12-14T06:50:05,043  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-14T06:50:05,049  INFO AWT-EventQueue-0 LibraryApp:windowClosing:112 - Пользователь закрыл приложение, выполняется освобождение ресурсов
+2026-12-14T06:52:46,940  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-14T06:52:46,943  INFO AWT-EventQueue-0 LibraryApp:show:94 - Запуск приложения «Управление библиотекой»
+2026-12-14T06:52:49,007  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-14T06:52:49,273  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 201
+2026-12-14T06:52:49,275  INFO AWT-EventQueue-0 LibraryApp:done:1268 - Таблица читателей обновлена, загружено записей 22
+2026-12-14T06:52:50,266  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-14T06:52:50,272  INFO AWT-EventQueue-0 LibraryApp:windowClosing:112 - Пользователь закрыл приложение, выполняется освобождение ресурсов
+2026-12-14T06:54:15,817  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-14T06:54:15,820  INFO AWT-EventQueue-0 LibraryApp:show:94 - Запуск приложения «Управление библиотекой»
+2026-12-14T06:54:17,864  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-14T06:54:18,116  INFO AWT-EventQueue-0 LibraryApp:done:1268 - Таблица читателей обновлена, загружено записей 22
+2026-12-14T06:54:18,122  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 201
+2026-12-14T06:54:28,810  INFO AWT-EventQueue-0 LibraryApp:onGenerateReport:1393 - Отчёт 'Полный отчёт' сохранён в формате PDF: C:\Users\kotla\OneDrive\Desktop\library_report.pdf
+2026-12-14T06:55:06,160  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-14T06:55:06,162  INFO AWT-EventQueue-0 LibraryApp:show:94 - Запуск приложения «Управление библиотекой»
+2026-12-14T06:55:08,129  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-14T06:55:08,409  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 201
+2026-12-14T06:55:08,409  INFO AWT-EventQueue-0 LibraryApp:done:1268 - Таблица читателей обновлена, загружено записей 22
+2026-12-14T06:55:12,722  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-14T06:55:12,728  INFO AWT-EventQueue-0 LibraryApp:windowClosing:112 - Пользователь закрыл приложение, выполняется освобождение ресурсов
+2026-12-14T06:55:24,926  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-14T06:55:24,928  INFO AWT-EventQueue-0 LibraryApp:show:94 - Запуск приложения «Управление библиотекой»
+2026-12-14T06:55:26,870  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-14T06:55:27,124  INFO AWT-EventQueue-0 LibraryApp:done:1268 - Таблица читателей обновлена, загружено записей 22
+2026-12-14T06:55:27,130  INFO AWT-EventQueue-0 LibraryApp:done:1226 - Таблица книг обновлена, загружено записей 201
+2026-12-14T06:55:28,026  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-14T06:55:28,032  INFO AWT-EventQueue-0 LibraryApp:windowClosing:112 - Пользователь закрыл приложение, выполняется освобождение ресурсов
+2026-12-14T06:59:42,871  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-14T06:59:42,874  INFO AWT-EventQueue-0 LibraryApp:show:93 - Запуск приложения «Управление библиотекой»
+2026-12-14T06:59:44,879  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-14T06:59:45,140  INFO AWT-EventQueue-0 LibraryApp:done:1233 - Таблица читателей обновлена, загружено записей 22
+2026-12-14T06:59:45,150  INFO AWT-EventQueue-0 LibraryApp:done:1191 - Таблица книг обновлена, загружено записей 201
+2026-12-14T06:59:48,118  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-14T06:59:48,123  INFO AWT-EventQueue-0 LibraryApp:windowClosing:111 - Пользователь закрыл приложение, выполняется освобождение ресурсов
+2026-12-14T07:04:21,056  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-14T07:04:21,058  INFO AWT-EventQueue-0 LibraryApp:show:92 - Запуск приложения «Управление библиотекой»
+2026-12-14T07:04:22,938  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-14T07:04:23,223  INFO AWT-EventQueue-0 LibraryApp:done:1173 - Таблица книг обновлена, загружено записей 201
+2026-12-14T07:04:23,223  INFO AWT-EventQueue-0 LibraryApp:done:1215 - Таблица читателей обновлена, загружено записей 22
+2026-12-14T07:04:40,513  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-14T07:04:40,519  INFO AWT-EventQueue-0 LibraryApp:windowClosing:110 - Пользователь закрыл приложение, выполняется освобождение ресурсов
+2026-12-14T07:17:21,637  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-14T07:17:21,640  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-14T07:17:23,775  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-14T07:17:24,046  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-14T07:17:24,046  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-14T07:17:33,049  INFO AWT-EventQueue-0 LibraryApp:done:709 - Данные сохранены в файл C:\Users\kotla\OneDrive\Desktop\library_data.xml, тип Всё вместе
+2026-12-14T07:17:55,781  INFO AWT-EventQueue-0 LibraryApp:done:709 - Данные сохранены в файл C:\Users\kotla\OneDrive\Desktop\library_data.xml, тип Всё вместе
+2026-12-14T07:18:11,039  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-001: всего экземпляров 12, доступно 12
+2026-12-14T07:18:11,049  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-003: всего экземпляров 10, доступно 9
+2026-12-14T07:18:11,055  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-0034: всего экземпляров 14, доступно 14
+2026-12-14T07:18:11,062  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-004: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,069  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-005: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,077  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-006: всего экземпляров 16, доступно 16
+2026-12-14T07:18:11,086  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-007: всего экземпляров 12, доступно 12
+2026-12-14T07:18:11,092  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-008: всего экземпляров 10, доступно 10
+2026-12-14T07:18:11,099  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-009: всего экземпляров 10, доступно 10
+2026-12-14T07:18:11,104  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-010: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,110  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-011: всего экземпляров 12, доступно 11
+2026-12-14T07:18:11,116  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-012: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,121  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-013: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,127  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-014: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,132  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-015: всего экземпляров 6, доступно 3
+2026-12-14T07:18:11,136  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-016: всего экземпляров 16, доступно 16
+2026-12-14T07:18:11,141  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-017: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,146  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-018: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,151  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-019: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,155  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-020: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,159  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-021: всего экземпляров 10, доступно 10
+2026-12-14T07:18:11,165  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-022: всего экземпляров 12, доступно 12
+2026-12-14T07:18:11,175  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-023: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,179  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-024: всего экземпляров 12, доступно 12
+2026-12-14T07:18:11,185  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-025: всего экземпляров 10, доступно 10
+2026-12-14T07:18:11,191  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-026: всего экземпляров 10, доступно 10
+2026-12-14T07:18:11,195  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-027: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,201  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-028: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,207  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-029: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,211  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-030: всего экземпляров 12, доступно 12
+2026-12-14T07:18:11,217  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-031: всего экземпляров 10, доступно 10
+2026-12-14T07:18:11,223  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-032: всего экземпляров 10, доступно 10
+2026-12-14T07:18:11,228  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-033: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,234  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-034: всего экземпляров 10, доступно 10
+2026-12-14T07:18:11,241  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-035: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,249  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-036: всего экземпляров 14, доступно 14
+2026-12-14T07:18:11,258  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-037: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,264  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-038: всего экземпляров 16, доступно 16
+2026-12-14T07:18:11,269  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-039: всего экземпляров 12, доступно 12
+2026-12-14T07:18:11,275  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-040: всего экземпляров 10, доступно 10
+2026-12-14T07:18:11,279  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-041: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,285  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-042: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,289  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-043: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,296  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-044: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,302  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-045: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,308  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-046: всего экземпляров 2, доступно 2
+2026-12-14T07:18:11,316  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-047: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,322  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-048: всего экземпляров 10, доступно 10
+2026-12-14T07:18:11,331  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-049: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,336  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-050: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,340  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-051: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,346  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-052: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,351  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-053: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,358  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-054: всего экземпляров 10, доступно 10
+2026-12-14T07:18:11,364  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-055: всего экземпляров 10, доступно 10
+2026-12-14T07:18:11,369  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-056: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,375  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-057: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,380  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-058: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,385  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-059: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,390  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-060: всего экземпляров 2, доступно 2
+2026-12-14T07:18:11,396  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-061: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,402  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-062: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,408  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-063: всего экземпляров 2, доступно 2
+2026-12-14T07:18:11,415  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-064: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,423  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-065: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,428  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-066: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,433  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-067: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,439  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-068: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,445  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-069: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,452  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-070: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,459  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-071: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,465  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-072: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,472  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-073: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,477  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-074: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,484  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-075: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,488  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-076: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,493  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-077: всего экземпляров 12, доступно 12
+2026-12-14T07:18:11,500  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-078: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,505  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-079: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,513  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-080: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,518  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-081: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,523  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-082: всего экземпляров 12, доступно 12
+2026-12-14T07:18:11,530  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-083: всего экземпляров 10, доступно 10
+2026-12-14T07:18:11,535  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-084: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,540  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-085: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,546  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-086: всего экземпляров 2, доступно 2
+2026-12-14T07:18:11,552  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-087: всего экземпляров 2, доступно 2
+2026-12-14T07:18:11,556  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-088: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,560  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-089: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,565  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-090: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,568  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-091: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,571  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-092: всего экземпляров 10, доступно 10
+2026-12-14T07:18:11,575  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-093: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,579  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-094: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,583  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-095: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,587  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-096: всего экземпляров 10, доступно 10
+2026-12-14T07:18:11,592  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-097: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,596  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-098: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,601  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-099: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,607  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-100: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,612  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-101: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,618  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-102: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,623  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-103: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,628  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-104: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,634  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-105: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,639  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-106: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,643  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-107: всего экземпляров 10, доступно 10
+2026-12-14T07:18:11,648  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-108: всего экземпляров 10, доступно 10
+2026-12-14T07:18:11,655  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-109: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,660  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-110: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,667  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-111: всего экземпляров 12, доступно 12
+2026-12-14T07:18:11,673  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-112: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,678  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-113: всего экземпляров 10, доступно 10
+2026-12-14T07:18:11,684  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-114: всего экземпляров 10, доступно 10
+2026-12-14T07:18:11,688  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-115: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,693  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-116: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,700  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-117: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,704  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-118: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,709  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-119: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,715  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-120: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,719  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-121: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,728  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-122: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,734  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-123: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,740  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-124: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,748  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-125: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,754  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-126: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,761  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-127: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,773  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-128: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,778  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-129: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,782  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-130: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,786  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-131: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,792  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-132: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,795  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-133: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,799  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-134: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,804  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-135: всего экземпляров 12, доступно 12
+2026-12-14T07:18:11,807  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-136: всего экземпляров 12, доступно 12
+2026-12-14T07:18:11,811  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-137: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,814  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-138: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,818  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-139: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,822  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-140: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,825  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-141: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,829  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-142: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,836  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-143: всего экземпляров 10, доступно 10
+2026-12-14T07:18:11,840  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-144: всего экземпляров 10, доступно 10
+2026-12-14T07:18:11,843  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-145: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,847  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-146: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,852  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-147: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,856  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-148: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,861  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-149: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,867  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-150: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,873  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-151: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,879  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-152: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,885  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-153: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,890  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-154: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,895  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-155: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,901  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-156: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,905  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-157: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,912  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-158: всего экземпляров 8, доступно 8
+2026-12-14T07:18:11,918  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-159: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,922  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-160: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,928  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-161: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,932  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-162: всего экземпляров 12, доступно 12
+2026-12-14T07:18:11,937  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-163: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,941  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-164: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,946  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-165: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,949  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-166: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,953  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-167: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,958  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-168: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,962  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-169: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,965  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-170: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,969  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-171: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,972  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-172: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,975  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-173: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,978  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-174: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,982  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-175: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,986  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-176: всего экземпляров 6, доступно 6
+2026-12-14T07:18:11,989  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-177: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,992  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-178: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,994  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-179: всего экземпляров 4, доступно 4
+2026-12-14T07:18:11,997  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-180: всего экземпляров 4, доступно 4
+2026-12-14T07:18:12,001  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-181: всего экземпляров 2, доступно 2
+2026-12-14T07:18:12,005  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-182: всего экземпляров 6, доступно 6
+2026-12-14T07:18:12,008  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-183: всего экземпляров 8, доступно 8
+2026-12-14T07:18:12,011  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-184: всего экземпляров 4, доступно 4
+2026-12-14T07:18:12,014  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-185: всего экземпляров 4, доступно 4
+2026-12-14T07:18:12,018  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-186: всего экземпляров 4, доступно 4
+2026-12-14T07:18:12,027  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-187: всего экземпляров 6, доступно 6
+2026-12-14T07:18:12,032  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-188: всего экземпляров 8, доступно 8
+2026-12-14T07:18:12,036  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-189: всего экземпляров 4, доступно 4
+2026-12-14T07:18:12,039  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-190: всего экземпляров 4, доступно 4
+2026-12-14T07:18:12,043  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-191: всего экземпляров 2, доступно 2
+2026-12-14T07:18:12,047  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-192: всего экземпляров 4, доступно 4
+2026-12-14T07:18:12,051  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-193: всего экземпляров 2, доступно 2
+2026-12-14T07:18:12,054  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-194: всего экземпляров 12, доступно 12
+2026-12-14T07:18:12,057  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-195: всего экземпляров 8, доступно 8
+2026-12-14T07:18:12,064  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-196: всего экземпляров 10, доступно 10
+2026-12-14T07:18:12,070  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-197: всего экземпляров 10, доступно 10
+2026-12-14T07:18:12,075  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-198: всего экземпляров 8, доступно 8
+2026-12-14T07:18:12,079  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-199: всего экземпляров 8, доступно 8
+2026-12-14T07:18:12,083  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-200: всего экземпляров 6, доступно 6
+2026-12-14T07:18:12,087  INFO pool-2-thread-2 Library:addBook:63 - Пополнен запас книги К-1111: всего экземпляров 2, доступно 2
+2026-12-14T07:18:12,095  WARN pool-2-thread-2 Library:addReader:317 - Регистрация отклонена: билет '531401' уже занят
+2026-12-14T07:18:12,104 ERROR AWT-EventQueue-0 LibraryApp:done:833 - Сбой загрузки данных из файла C:\Users\kotla\OneDrive\Desktop\library_data.xml
+java.util.concurrent.ExecutionException: library.app.exceptions.InvalidDataException: Поле "studentCardNumber": читатель с номером билета "531401" уже существует
+	at java.util.concurrent.FutureTask.report(FutureTask.java:124) ~[?:?]
+	at java.util.concurrent.FutureTask.get(FutureTask.java:193) ~[?:?]
+	at javax.swing.SwingWorker.get(SwingWorker.java:610) ~[?:?]
+	at library.app.gui.LibraryApp$5.done(LibraryApp.java:824) [classes/:?]
+	at javax.swing.SwingWorker$4.run(SwingWorker.java:747) [?:?]
+	at javax.swing.SwingWorker$DoSubmitAccumulativeRunnable.run(SwingWorker.java:837) [?:?]
+	at sun.swing.AccumulativeRunnable.run(AccumulativeRunnable.java:112) [?:?]
+	at javax.swing.SwingWorker$DoSubmitAccumulativeRunnable.actionPerformed(SwingWorker.java:847) [?:?]
+	at javax.swing.Timer.fireActionPerformed(Timer.java:289) [?:?]
+	at javax.swing.Timer$DoPostEvent.run(Timer.java:221) [?:?]
+	at java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:323) [?:?]
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:714) [?:?]
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:693) [?:?]
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+Caused by: library.app.exceptions.InvalidDataException: Поле "studentCardNumber": читатель с номером билета "531401" уже существует
+	at library.app.models.Library.addReader(Library.java:320) ~[classes/:?]
+	at library.app.gui.LibraryApp$5.doInBackground(LibraryApp.java:807) ~[classes/:?]
+	at library.app.gui.LibraryApp$5.doInBackground(LibraryApp.java:753) ~[classes/:?]
+	at javax.swing.SwingWorker$1.call(SwingWorker.java:303) ~[?:?]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:330) ~[?:?]
+	at javax.swing.SwingWorker.run(SwingWorker.java:340) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614) ~[?:?]
+	at java.lang.Thread.run(Thread.java:1516) ~[?:?]
+2026-12-14T07:18:12,156  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-14T07:18:12,160  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-14T12:02:18,711  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-14T12:02:18,714  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-14T12:02:21,403  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-14T12:02:21,692  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-14T12:02:21,700  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-14T12:04:29,373  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-14T12:04:29,387  INFO AWT-EventQueue-0 LibraryApp:windowClosing:113 - Пользователь закрыл приложение, выполняется освобождение ресурсов
+2026-12-14T12:08:25,826  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-14T12:08:25,829  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-14T12:08:28,078  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-14T12:08:28,361  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-14T12:08:28,361  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-14T12:08:32,295  WARN AWT-EventQueue-0 LibraryApp:onRemoveReader:563 - Удаление отклонено: пользователь не выбрал строку в таблице читателей
+2026-12-14T12:08:38,702  WARN AWT-EventQueue-0 LibraryApp:onRemoveReader:563 - Удаление отклонено: пользователь не выбрал строку в таблице читателей
+2026-12-14T12:08:50,771  WARN AWT-EventQueue-0 Library:removeReader:354 - Удаление отклонено: у читателя '531401' книг на руках 1
+2026-12-14T12:08:50,777  WARN AWT-EventQueue-0 LibraryApp:onRemoveReader:599 - Удаление запрещено правилами: Нельзя удалить читателя: у него на руках 1 книг. Сначала примите возвраты.
+2026-12-14T12:11:09,220  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-14T12:11:09,224  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-14T12:11:11,650  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-14T12:11:11,881  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-14T12:11:11,884  INFO AWT-EventQueue-0 LibraryApp:windowClosing:113 - Пользователь закрыл приложение, выполняется освобождение ресурсов
+2026-12-14T12:11:18,935  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-14T12:11:18,939  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-14T12:11:21,190  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-14T12:11:21,463  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-14T12:11:21,469  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-14T12:11:25,765  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-14T12:11:25,775  INFO AWT-EventQueue-0 LibraryApp:windowClosing:113 - Пользователь закрыл приложение, выполняется освобождение ресурсов
+2026-12-14T12:11:54,099  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-14T12:11:54,101  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-14T12:11:56,529  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-14T12:11:56,850  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-14T12:11:56,852  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-14T12:11:59,660  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-14T12:11:59,665  INFO AWT-EventQueue-0 LibraryApp:windowClosing:113 - Пользователь закрыл приложение, выполняется освобождение ресурсов
+2026-12-14T12:13:03,722  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-14T12:13:03,726  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-14T12:13:06,380  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-14T12:13:06,668  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-14T12:13:06,675  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-14T12:13:10,624  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-14T12:13:10,637  INFO AWT-EventQueue-0 LibraryApp:windowClosing:113 - Пользователь закрыл приложение, выполняется освобождение ресурсов
+2026-12-14T12:14:32,978  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-14T12:14:32,981  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-14T12:14:35,445  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-14T12:14:35,710  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-14T12:14:35,718  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-14T12:14:37,838  INFO AWT-EventQueue-0 LibraryApp:onAddBook:428 - Пользователь открыл диалог добавления книги
+2026-12-14T12:14:49,910  INFO AWT-EventQueue-0 LibraryStatistics:<init>:56 - Статистика собрана: наименований 201, экземпляров 1394, свободно 1389, выдано 5, читателей 22
+2026-12-14T12:14:54,534  INFO AWT-EventQueue-0 LibraryApp:onGenerateReport:1448 - Отчёт 'Полный отчёт' сохранён в формате PDF: C:\Users\kotla\OneDrive\Desktop\library_report.pdf
+2026-12-14T12:16:12,954  INFO AWT-EventQueue-0 LibraryApp:onAddBook:428 - Пользователь открыл диалог добавления книги
+2026-12-14T12:16:24,131  INFO AWT-EventQueue-0 LibraryApp:onScopeChanged:282 - Область поиска изменена на Читатели
+2026-12-14T12:16:37,166  INFO AWT-EventQueue-0 LibraryApp:onDeleteBook:390 - Пользователь отменил списание книги К-001
+2026-12-14T12:16:45,282  INFO AWT-EventQueue-0 LibraryApp:onRemoveReader:582 - Пользователь отменил удаление читателя 531401
+2026-12-18T22:27:55,694  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-18T22:27:55,699  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-18T22:27:58,658  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-18T22:27:59,000  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-18T22:27:59,001  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-18T22:28:00,037  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-18T22:28:00,047  INFO AWT-EventQueue-0 LibraryApp:windowClosing:113 - Пользователь закрыл приложение, выполняется освобождение ресурсов
+2026-12-18T23:21:59,325  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-18T23:21:59,331  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-18T23:22:06,202  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-18T23:22:07,503  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-18T23:22:07,528  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-18T23:22:29,887  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-18T23:22:29,892  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-18T23:22:33,778  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-18T23:22:34,169  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-18T23:22:34,171  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-18T23:22:43,078  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-18T23:22:43,080  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-18T23:22:46,859  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-18T23:22:47,788  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-18T23:22:47,806  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-18T23:33:36,422  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-18T23:33:36,426  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-18T23:33:38,737  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-18T23:33:39,042  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-18T23:33:39,048  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-18T23:33:41,724  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-18T23:33:41,729  INFO AWT-EventQueue-0 LibraryApp:windowClosing:113 - Пользователь закрыл приложение, выполняется освобождение ресурсов
+2026-12-18T23:39:51,446  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-18T23:39:51,449  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-18T23:39:55,521  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-18T23:39:56,358  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-18T23:39:56,372  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-18T23:40:36,597  INFO AWT-EventQueue-0 LibraryApp:openBookOperation:467 - Пользователь запросил выдачу книги
+2026-12-18T23:40:38,517  INFO AWT-EventQueue-0 LibraryApp:done:486 - Пользователь отменил операцию
+2026-12-18T23:40:43,347  WARN AWT-EventQueue-0 LibraryApp:onDeleteBook:341 - Списание отклонено: пользователь не выбрал строку в таблице книг
+2026-12-18T23:40:54,902  INFO AWT-EventQueue-0 LibraryStatistics:<init>:56 - Статистика собрана: наименований 201, экземпляров 1394, свободно 1389, выдано 5, читателей 22
+2026-12-18T23:40:58,856  INFO AWT-EventQueue-0 LibraryApp:onGenerateReport:1448 - Отчёт 'Полный отчёт' сохранён в формате PDF: C:\Users\kotla\OneDrive\Desktop\library_report.pdf
+2026-12-18T23:41:03,948  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-18T23:41:03,955  INFO AWT-EventQueue-0 LibraryApp:windowClosing:113 - Пользователь закрыл приложение, выполняется освобождение ресурсов
+2026-12-18T23:48:53,922  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-18T23:48:53,927  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-18T23:48:58,830  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-18T23:49:00,053  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-18T23:49:00,138  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-18T23:49:05,275  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-18T23:49:05,279  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-18T23:49:10,348  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-18T23:49:11,520  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-18T23:49:11,520  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-19T00:02:39,608  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-19T00:02:39,611  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-19T00:02:43,095  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-19T00:02:44,267  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-19T00:02:44,303  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-20T15:25:27,244  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-20T15:25:27,249  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-20T15:25:31,728  INFO pool-2-thread-2 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-20T15:25:32,024  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-20T15:25:32,025  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-20T15:25:41,036  INFO AWT-EventQueue-0 LibraryStatistics:<init>:56 - Статистика собрана: наименований 201, экземпляров 1394, свободно 1389, выдано 5, читателей 22
+2026-12-20T15:25:45,795  INFO AWT-EventQueue-0 LibraryApp:onGenerateReport:1448 - Отчёт 'Полный отчёт' сохранён в формате PDF: C:\Users\kotla\OneDrive\Desktop\library_report.pdf
+2026-12-20T16:20:22,306  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-20T16:20:22,338  INFO AWT-EventQueue-0 LibraryApp:windowClosing:113 - Пользователь закрыл приложение, выполняется освобождение ресурсов

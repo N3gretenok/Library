@@ -1,0 +1,111 @@
+2026-12-19T00:03:00,609  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-19T00:03:00,611  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-19T00:03:00,670 DEBUG AWT-EventQueue-0 LibraryApp:initTables:1219 - Таблицы и сортировщики созданы
+2026-12-19T00:03:00,697 DEBUG AWT-EventQueue-0 LibraryApp:updateFieldCombo:290 - Область поиска: Книги, доступно полей 7
+2026-12-19T00:03:00,807 DEBUG AWT-EventQueue-0 LibraryApp:show:120 - Главная экранная форма построена и готова к отображению
+2026-12-19T00:03:00,808 DEBUG pool-2-thread-2 Library:getAllReaders:388 - Запрос списка читателей из базы данных
+2026-12-19T00:03:00,809 DEBUG pool-2-thread-1 Library:getAllBooks:376 - Запрос списка книг из базы данных
+2026-12-19T00:03:00,810 DEBUG pool-2-thread-2 HibernateUtil:getSessionFactory:44 - SessionFactory отсутствует, начинается инициализация
+2026-12-19T00:03:00,830 DEBUG pool-2-thread-2 logging:logProvider:152 - Logging Provider: org.jboss.logging.Log4j2LoggerProvider
+2026-12-19T00:03:02,958  INFO pool-2-thread-2 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-19T00:03:03,232 DEBUG pool-2-thread-1 Library:getAllBooks:380 - Из базы данных загружено книг: 201
+2026-12-19T00:03:03,232 DEBUG pool-2-thread-2 Library:getAllReaders:394 - Из базы данных загружено читателей: 22
+2026-12-19T00:03:03,274 DEBUG AWT-EventQueue-0 LibraryApp:refreshGenreFilter:884 - Список жанров обновлён, вариантов 25
+2026-12-19T00:03:03,276 DEBUG AWT-EventQueue-0 LibraryApp:applyBookView:974 - Фильтр книг применён, видно 201 из 201
+2026-12-19T00:03:03,278  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-19T00:03:03,278 DEBUG AWT-EventQueue-0 LibraryApp:applyReaderView:988 - Фильтр читателей применён, видно 22 из 22
+2026-12-19T00:03:03,279  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-19T00:03:38,045  INFO AWT-EventQueue-0 HibernateUtil:shutdown:64 - Закрытие SessionFactory
+2026-12-19T00:03:38,051  INFO AWT-EventQueue-0 LibraryApp:windowClosing:113 - Пользователь закрыл приложение, выполняется освобождение ресурсов
+2026-12-19T00:22:12,077  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-19T00:22:12,080  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-19T00:22:12,156 DEBUG AWT-EventQueue-0 LibraryApp:initTables:1219 - Таблицы и сортировщики созданы
+2026-12-19T00:22:12,189 DEBUG AWT-EventQueue-0 LibraryApp:updateFieldCombo:290 - Область поиска: Книги, доступно полей 7
+2026-12-19T00:22:12,292 DEBUG AWT-EventQueue-0 LibraryApp:show:120 - Главная экранная форма построена и готова к отображению
+2026-12-19T00:22:12,293 DEBUG pool-2-thread-1 Library:getAllBooks:376 - Запрос списка книг из базы данных
+2026-12-19T00:22:12,293 DEBUG pool-2-thread-2 Library:getAllReaders:388 - Запрос списка читателей из базы данных
+2026-12-19T00:22:12,295 DEBUG pool-2-thread-1 HibernateUtil:getSessionFactory:44 - SessionFactory отсутствует, начинается инициализация
+2026-12-19T00:22:12,315 DEBUG pool-2-thread-1 logging:logProvider:152 - Logging Provider: org.jboss.logging.Log4j2LoggerProvider
+2026-12-19T00:22:16,363  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-19T00:22:17,420 DEBUG pool-2-thread-2 Library:getAllReaders:394 - Из базы данных загружено читателей: 22
+2026-12-19T00:22:17,433 DEBUG pool-2-thread-1 Library:getAllBooks:380 - Из базы данных загружено книг: 201
+2026-12-19T00:22:17,458 DEBUG AWT-EventQueue-0 LibraryApp:applyReaderView:988 - Фильтр читателей применён, видно 22 из 22
+2026-12-19T00:22:17,469  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-19T00:22:17,510 DEBUG AWT-EventQueue-0 LibraryApp:refreshGenreFilter:884 - Список жанров обновлён, вариантов 25
+2026-12-19T00:22:17,512 DEBUG AWT-EventQueue-0 LibraryApp:applyBookView:974 - Фильтр книг применён, видно 201 из 201
+2026-12-19T00:22:17,514  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-20T05:20:47,777  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-20T05:20:47,781  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-20T05:20:47,867 DEBUG AWT-EventQueue-0 LibraryApp:initTables:1219 - Таблицы и сортировщики созданы
+2026-12-20T05:20:47,922 DEBUG AWT-EventQueue-0 LibraryApp:updateFieldCombo:290 - Область поиска: Книги, доступно полей 7
+2026-12-20T05:20:48,030 DEBUG AWT-EventQueue-0 LibraryApp:show:120 - Главная экранная форма построена и готова к отображению
+2026-12-20T05:20:48,031 DEBUG pool-2-thread-1 Library:getAllBooks:376 - Запрос списка книг из базы данных
+2026-12-20T05:20:48,031 DEBUG pool-2-thread-2 Library:getAllReaders:388 - Запрос списка читателей из базы данных
+2026-12-20T05:20:48,032 DEBUG pool-2-thread-1 HibernateUtil:getSessionFactory:44 - SessionFactory отсутствует, начинается инициализация
+2026-12-20T05:20:48,048 DEBUG pool-2-thread-1 logging:logProvider:152 - Logging Provider: org.jboss.logging.Log4j2LoggerProvider
+2026-12-20T05:20:50,208  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-20T05:20:50,457 DEBUG pool-2-thread-2 Library:getAllReaders:394 - Из базы данных загружено читателей: 22
+2026-12-20T05:20:50,463 DEBUG pool-2-thread-1 Library:getAllBooks:380 - Из базы данных загружено книг: 201
+2026-12-20T05:20:50,496 DEBUG AWT-EventQueue-0 LibraryApp:applyReaderView:988 - Фильтр читателей применён, видно 22 из 22
+2026-12-20T05:20:50,498  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-20T05:20:50,503 DEBUG AWT-EventQueue-0 LibraryApp:refreshGenreFilter:884 - Список жанров обновлён, вариантов 25
+2026-12-20T05:20:50,504 DEBUG AWT-EventQueue-0 LibraryApp:applyBookView:974 - Фильтр книг применён, видно 201 из 201
+2026-12-20T05:20:50,504  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-20T05:20:52,001  INFO AWT-EventQueue-0 LibraryApp:onAddBook:428 - Пользователь открыл диалог добавления книги
+2026-12-20T05:20:52,032 DEBUG AWT-EventQueue-0 AddBookDialog:<init>:59 - Экранная форма добавления книги построена
+2026-12-20T05:20:54,192 DEBUG AWT-EventQueue-0 LibraryApp:onAddBook:434 - Пользователь отказался от добавления книги
+2026-12-20T05:23:09,912  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-20T05:23:09,914  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-20T05:23:09,983 DEBUG AWT-EventQueue-0 LibraryApp:initTables:1219 - Таблицы и сортировщики созданы
+2026-12-20T05:23:10,003 DEBUG AWT-EventQueue-0 LibraryApp:updateFieldCombo:290 - Область поиска: Книги, доступно полей 7
+2026-12-20T05:23:10,069 DEBUG AWT-EventQueue-0 LibraryApp:show:120 - Главная экранная форма построена и готова к отображению
+2026-12-20T05:23:10,070 DEBUG pool-2-thread-1 Library:getAllBooks:376 - Запрос списка книг из базы данных
+2026-12-20T05:23:10,070 DEBUG pool-2-thread-2 Library:getAllReaders:388 - Запрос списка читателей из базы данных
+2026-12-20T05:23:10,071 DEBUG pool-2-thread-1 HibernateUtil:getSessionFactory:44 - SessionFactory отсутствует, начинается инициализация
+2026-12-20T05:23:10,084 DEBUG pool-2-thread-1 logging:logProvider:152 - Logging Provider: org.jboss.logging.Log4j2LoggerProvider
+2026-12-20T05:23:12,135  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-20T05:23:12,946 DEBUG pool-2-thread-1 Library:getAllBooks:380 - Из базы данных загружено книг: 201
+2026-12-20T05:23:12,947 DEBUG pool-2-thread-2 Library:getAllReaders:394 - Из базы данных загружено читателей: 22
+2026-12-20T05:23:13,005 DEBUG AWT-EventQueue-0 LibraryApp:refreshGenreFilter:884 - Список жанров обновлён, вариантов 25
+2026-12-20T05:23:13,010 DEBUG AWT-EventQueue-0 LibraryApp:applyBookView:974 - Фильтр книг применён, видно 201 из 201
+2026-12-20T05:23:13,018  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-20T05:23:13,019 DEBUG AWT-EventQueue-0 LibraryApp:applyReaderView:988 - Фильтр читателей применён, видно 22 из 22
+2026-12-20T05:23:13,020  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-20T05:24:33,937 DEBUG AWT-EventQueue-0 LibraryApp:onSearch:1226 - Поиск: область=Книги, поле=Шифр, запрос='К-005	Идиот	Фёдор Достоевский	1869	Роман	8	8'
+2026-12-20T05:24:33,942 DEBUG AWT-EventQueue-0 LibraryApp:applyBookView:974 - Фильтр книг применён, видно 0 из 201
+2026-12-20T05:24:33,942 DEBUG AWT-EventQueue-0 LibraryApp:applyReaderView:988 - Фильтр читателей применён, видно 22 из 22
+2026-12-20T05:24:33,943  INFO AWT-EventQueue-0 LibraryApp:onSearch:1243 - Поиск книг: поле=Шифр, запрос='К-005	Идиот	Фёдор Достоевский	1869	Роман	8	8', найдено 0 из 201
+2026-12-20T05:24:33,944  WARN AWT-EventQueue-0 LibraryApp:onSearch:1246 - Поиск не дал результатов: поле=Шифр, запрос='К-005	Идиот	Фёдор Достоевский	1869	Роман	8	8'
+2026-12-20T05:24:41,305 DEBUG AWT-EventQueue-0 LibraryApp:onSearch:1226 - Поиск: область=Книги, поле=Шифр, запрос='К-005'
+2026-12-20T05:24:41,306 DEBUG AWT-EventQueue-0 LibraryApp:applyBookView:974 - Фильтр книг применён, видно 1 из 201
+2026-12-20T05:24:41,306 DEBUG AWT-EventQueue-0 LibraryApp:applyReaderView:988 - Фильтр читателей применён, видно 22 из 22
+2026-12-20T05:24:41,307  INFO AWT-EventQueue-0 LibraryApp:onSearch:1243 - Поиск книг: поле=Шифр, запрос='К-005', найдено 1 из 201
+2026-12-20T15:22:56,043  INFO AWT-EventQueue-0 Library:<init>:26 - Создан объект библиотеки 'Городская библиотека №1'
+2026-12-20T15:22:56,048  INFO AWT-EventQueue-0 LibraryApp:show:95 - Запуск приложения «Управление библиотекой»
+2026-12-20T15:22:56,164 DEBUG AWT-EventQueue-0 LibraryApp:initTables:1219 - Таблицы и сортировщики созданы
+2026-12-20T15:22:56,219 DEBUG AWT-EventQueue-0 LibraryApp:updateFieldCombo:290 - Область поиска: Книги, доступно полей 7
+2026-12-20T15:22:56,364 DEBUG AWT-EventQueue-0 LibraryApp:show:120 - Главная экранная форма построена и готова к отображению
+2026-12-20T15:22:56,366 DEBUG pool-2-thread-1 Library:getAllBooks:376 - Запрос списка книг из базы данных
+2026-12-20T15:22:56,366 DEBUG pool-2-thread-2 Library:getAllReaders:388 - Запрос списка читателей из базы данных
+2026-12-20T15:22:56,368 DEBUG pool-2-thread-1 HibernateUtil:getSessionFactory:44 - SessionFactory отсутствует, начинается инициализация
+2026-12-20T15:22:56,393 DEBUG pool-2-thread-1 logging:logProvider:152 - Logging Provider: org.jboss.logging.Log4j2LoggerProvider
+2026-12-20T15:22:59,205  INFO pool-2-thread-1 HibernateUtil:getSessionFactory:47 - SessionFactory успешно создана
+2026-12-20T15:22:59,525 DEBUG pool-2-thread-1 Library:getAllBooks:380 - Из базы данных загружено книг: 201
+2026-12-20T15:22:59,525 DEBUG pool-2-thread-2 Library:getAllReaders:394 - Из базы данных загружено читателей: 22
+2026-12-20T15:22:59,566 DEBUG AWT-EventQueue-0 LibraryApp:refreshGenreFilter:884 - Список жанров обновлён, вариантов 25
+2026-12-20T15:22:59,569 DEBUG AWT-EventQueue-0 LibraryApp:applyBookView:974 - Фильтр книг применён, видно 201 из 201
+2026-12-20T15:22:59,571  INFO AWT-EventQueue-0 LibraryApp:done:1281 - Таблица книг обновлена, загружено записей 201
+2026-12-20T15:22:59,571 DEBUG AWT-EventQueue-0 LibraryApp:applyReaderView:988 - Фильтр читателей применён, видно 22 из 22
+2026-12-20T15:22:59,572  INFO AWT-EventQueue-0 LibraryApp:done:1323 - Таблица читателей обновлена, загружено записей 22
+2026-12-20T15:23:13,128 DEBUG AWT-EventQueue-0 Library:getAllBooks:376 - Запрос списка книг из базы данных
+2026-12-20T15:23:13,144 DEBUG AWT-EventQueue-0 Library:getAllBooks:380 - Из базы данных загружено книг: 201
+2026-12-20T15:23:13,145 DEBUG AWT-EventQueue-0 Library:getAllReaders:388 - Запрос списка читателей из базы данных
+2026-12-20T15:23:13,151 DEBUG AWT-EventQueue-0 Library:getAllReaders:394 - Из базы данных загружено читателей: 22
+2026-12-20T15:23:13,158  INFO AWT-EventQueue-0 LibraryStatistics:<init>:56 - Статистика собрана: наименований 201, экземпляров 1394, свободно 1389, выдано 5, читателей 22
+2026-12-20T15:23:15,881  INFO AWT-EventQueue-0 LibraryApp:onGenerateReport:1448 - Отчёт 'Полный отчёт' сохранён в формате PDF: C:\Users\kotla\OneDrive\Desktop\library_report.pdf
+2026-12-20T15:24:45,672 DEBUG AWT-EventQueue-0 Library:getAllBooks:376 - Запрос списка книг из базы данных
+2026-12-20T15:24:45,698 DEBUG AWT-EventQueue-0 Library:getAllBooks:380 - Из базы данных загружено книг: 201
+2026-12-20T15:24:45,699 DEBUG AWT-EventQueue-0 Library:getAllReaders:388 - Запрос списка читателей из базы данных
+2026-12-20T15:24:45,710 DEBUG AWT-EventQueue-0 Library:getAllReaders:394 - Из базы данных загружено читателей: 22
+2026-12-20T15:24:45,711  INFO AWT-EventQueue-0 LibraryStatistics:<init>:56 - Статистика собрана: наименований 201, экземпляров 1394, свободно 1389, выдано 5, читателей 22
+2026-12-20T15:24:46,044  INFO AWT-EventQueue-0 LibraryApp:onGenerateReport:1448 - Отчёт 'Полный отчёт' сохранён в формате PDF: C:\Users\kotla\OneDrive\Desktop\library_report.pdf

@@ -1,0 +1,45 @@
+@startuml fig8-exceptions
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+hide circle
+
+
+class "java.lang.Exception" as Exception
+class LibraryException {
+  +LibraryException(message: String)
+  +LibraryException(message: String, cause: Throwable)
+}
+class InvalidDataException {
+  -fieldName: String
+  +InvalidDataException(field: String, message: String)
+  +getFieldName(): String
+}
+class BookNotFoundException {
+  +BookNotFoundException(cipher: String)
+}
+class ReaderNotFoundException {
+  +ReaderNotFoundException(card: String)
+}
+class BookAlreadyIssuedException {
+  +BookAlreadyIssuedException(cipher: String)
+}
+class MaxBooksExceededException {
+  -currentCount: int
+  -maxBooks: int
+  +MaxBooksExceededException(current: int, max: int)
+  +getCurrentCount(): int
+  +getMaxBooks(): int
+}
+class FileOperationException {
+  +FileOperationException(message: String)
+  +FileOperationException(message: String, cause: Throwable)
+}
+
+Exception <|-- LibraryException
+LibraryException <|-- InvalidDataException
+LibraryException <|-- BookNotFoundException
+LibraryException <|-- ReaderNotFoundException
+LibraryException <|-- BookAlreadyIssuedException
+LibraryException <|-- MaxBooksExceededException
+LibraryException <|-- FileOperationException
+@enduml

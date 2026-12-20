@@ -1,0 +1,270 @@
+2026-12-20T05:13:48,258 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:13:48,285  WARN main BookValidator:validateReader:78 - Проверка читателя отклонена: билет '12' короче трёх символов
+2026-12-20T05:13:48,287 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,293  WARN main BookValidator:validateBook:58 - Проверка книги 'B001' отклонена: год 999 вне диапазона 1800-2026
+2026-12-20T05:13:48,295 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,296 DEBUG main BookValidator:validateBook:63 - Книга 'B001' успешно прошла проверку
+2026-12-20T05:13:48,297 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:13:48,297 DEBUG main BookValidator:validateReader:105 - Читатель '2024001' успешно прошёл проверку
+2026-12-20T05:13:48,298 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:13:48,298  WARN main BookValidator:validateReader:100 - Проверка читателя '2024001' отклонена: имя или фамилия короче двух символов
+2026-12-20T05:13:48,298 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,299 DEBUG main BookValidator:validateBook:63 - Книга 'B001' успешно прошла проверку
+2026-12-20T05:13:48,299 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,300  WARN main BookValidator:validateBook:42 - Проверка книги 'B001' отклонена: жанр '2020' содержит цифры
+2026-12-20T05:13:48,300 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:13:48,300  WARN main BookValidator:validateReader:90 - Проверка читателя '2024001' отклонена: не заполнено имя
+2026-12-20T05:13:48,301 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,301 DEBUG main BookValidator:validateBook:63 - Книга 'B001' успешно прошла проверку
+2026-12-20T05:13:48,302 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,302  WARN main BookValidator:validateBook:33 - Проверка книги 'B001' отклонена: не заполнен автор
+2026-12-20T05:13:48,303 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:13:48,304  WARN main BookValidator:validateReader:74 - Проверка читателя отклонена: не заполнен номер билета
+2026-12-20T05:13:48,304 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,305  WARN main BookValidator:validateBook:21 - Проверка книги отклонена: не заполнен шифр
+2026-12-20T05:13:48,305 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:13:48,305  WARN main BookValidator:validateReader:95 - Проверка читателя '2024001' отклонена: не заполнена фамилия
+2026-12-20T05:13:48,306 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:13:48,306  WARN main BookValidator:validateReader:74 - Проверка читателя отклонена: не заполнен номер билета
+2026-12-20T05:13:48,306 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,306  WARN main BookValidator:validateBook:17 - Проверка книги отклонена: передан пустой объект
+2026-12-20T05:13:48,307 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,307 DEBUG main BookValidator:validateBook:63 - Книга 'B001' успешно прошла проверку
+2026-12-20T05:13:48,307 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,308  WARN main BookValidator:validateBook:29 - Проверка книги 'B001' отклонена: не заполнено название
+2026-12-20T05:13:48,308 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,308  WARN main BookValidator:validateBook:42 - Проверка книги 'B001' отклонена: жанр 'Роман2' содержит цифры
+2026-12-20T05:13:48,330 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,331  WARN main BookValidator:validateBook:29 - Проверка книги 'B001' отклонена: не заполнено название
+2026-12-20T05:13:48,332 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:13:48,332  WARN main BookValidator:validateReader:70 - Проверка читателя отклонена: передан пустой объект
+2026-12-20T05:13:48,333 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,333  WARN main BookValidator:validateBook:25 - Проверка книги отклонена: шифр 'A' короче двух символов
+2026-12-20T05:13:48,333 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:13:48,334  WARN main BookValidator:validateReader:95 - Проверка читателя '2024001' отклонена: не заполнена фамилия
+2026-12-20T05:13:48,335 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,335  WARN main BookValidator:validateBook:37 - Проверка книги 'B001' отклонена: автор '12345' не содержит букв
+2026-12-20T05:13:48,336 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,339  WARN main BookValidator:validateBook:33 - Проверка книги 'B001' отклонена: не заполнен автор
+2026-12-20T05:13:48,340 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,341 DEBUG main BookValidator:validateBook:63 - Книга 'B001' успешно прошла проверку
+2026-12-20T05:13:48,341 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,341  WARN main BookValidator:validateBook:42 - Проверка книги 'B001' отклонена: жанр 'Фантастика 2' содержит цифры
+2026-12-20T05:13:48,354 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,354  WARN main BookValidator:validateBook:21 - Проверка книги отклонена: не заполнен шифр
+2026-12-20T05:13:48,355 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,355 DEBUG main BookValidator:validateBook:63 - Книга 'B001' успешно прошла проверку
+2026-12-20T05:13:48,357 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:13:48,357  WARN main BookValidator:validateReader:100 - Проверка читателя '2024001' отклонена: имя или фамилия короче двух символов
+2026-12-20T05:13:48,358 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,358  WARN main BookValidator:validateBook:37 - Проверка книги 'B001' отклонена: автор '123 456 !!!' не содержит букв
+2026-12-20T05:13:48,359 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,359  WARN main BookValidator:validateBook:29 - Проверка книги 'B001' отклонена: не заполнено название
+2026-12-20T05:13:48,360 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,360 DEBUG main BookValidator:validateBook:63 - Книга 'B001' успешно прошла проверку
+2026-12-20T05:13:48,361 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:13:48,361  WARN main BookValidator:validateReader:90 - Проверка читателя '2024001' отклонена: не заполнено имя
+2026-12-20T05:13:48,361 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,361  WARN main BookValidator:validateBook:58 - Проверка книги 'B001' отклонена: год 2101 вне диапазона 1800-2026
+2026-12-20T05:13:48,386 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,386  WARN main BookValidator:validateBook:37 - Проверка книги 'B001' отклонена: автор '777' не содержит букв
+2026-12-20T05:13:48,387 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:13:48,387  WARN main BookValidator:validateReader:95 - Проверка читателя '2024001' отклонена: не заполнена фамилия
+2026-12-20T05:13:48,387 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,387  WARN main BookValidator:validateBook:21 - Проверка книги отклонена: не заполнен шифр
+2026-12-20T05:13:48,391 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,391  WARN main BookValidator:validateBook:58 - Проверка книги 'B001' отклонена: год -1 вне диапазона 1800-2026
+2026-12-20T05:13:48,392 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,392 DEBUG main BookValidator:validateBook:63 - Книга 'B001' успешно прошла проверку
+2026-12-20T05:13:48,400  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:13:48,400 DEBUG main Library:addBook:34 - Добавление книги: начата проверка данных
+2026-12-20T05:13:48,400 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,401  WARN main BookValidator:validateBook:29 - Проверка книги 'B001' отклонена: не заполнено название
+2026-12-20T05:13:48,401  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:13:48,401 DEBUG main Library:changeBookCipher:86 - Смена шифра книги: старый=B001, новый=null
+2026-12-20T05:13:48,401  WARN main Library:changeBookCipher:89 - Смена шифра отклонена: новый шифр пуст
+2026-12-20T05:13:48,402  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:13:48,402 DEBUG main Library:addBook:34 - Добавление книги: начата проверка данных
+2026-12-20T05:13:48,402 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,403  WARN main BookValidator:validateBook:58 - Проверка книги 'B001' отклонена: год 999 вне диапазона 1800-2026
+2026-12-20T05:13:48,403  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:13:48,404 DEBUG main Library:addBook:34 - Добавление книги: начата проверка данных
+2026-12-20T05:13:48,404 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,404  WARN main BookValidator:validateBook:29 - Проверка книги 'B001' отклонена: не заполнено название
+2026-12-20T05:13:48,404  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:13:48,405  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:13:48,405 DEBUG main Library:addReader:309 - Регистрация читателя: начата проверка данных
+2026-12-20T05:13:48,405 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:13:48,405  WARN main BookValidator:validateReader:95 - Проверка читателя '2024001' отклонена: не заполнена фамилия
+2026-12-20T05:13:48,425  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:13:48,425 DEBUG main Library:addBook:34 - Добавление книги: начата проверка данных
+2026-12-20T05:13:48,425 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,426  WARN main BookValidator:validateBook:25 - Проверка книги отклонена: шифр 'A' короче двух символов
+2026-12-20T05:13:48,426  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:13:48,426 DEBUG main Library:addBook:34 - Добавление книги: начата проверка данных
+2026-12-20T05:13:48,426 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,426  WARN main BookValidator:validateBook:33 - Проверка книги 'B001' отклонена: не заполнен автор
+2026-12-20T05:13:48,427  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:13:48,427 DEBUG main Library:addBook:34 - Добавление книги: начата проверка данных
+2026-12-20T05:13:48,427 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:13:48,427  WARN main BookValidator:validateBook:17 - Проверка книги отклонена: передан пустой объект
+2026-12-20T05:13:48,428  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:13:48,428 DEBUG main Library:changeBookCipher:86 - Смена шифра книги: старый=B001, новый=A
+2026-12-20T05:13:48,428  WARN main Library:changeBookCipher:93 - Смена шифра отклонена: новый шифр 'A' короче двух символов
+2026-12-20T05:13:48,428  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:13:48,429 DEBUG main Library:addReader:309 - Регистрация читателя: начата проверка данных
+2026-12-20T05:13:48,429 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:13:48,429  WARN main BookValidator:validateReader:78 - Проверка читателя отклонена: билет '12' короче трёх символов
+2026-12-20T05:13:48,429  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:13:48,430 DEBUG main Library:addReader:309 - Регистрация читателя: начата проверка данных
+2026-12-20T05:13:48,430 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:13:48,430  WARN main BookValidator:validateReader:95 - Проверка читателя '2024001' отклонена: не заполнена фамилия
+2026-12-20T05:13:48,447  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:13:48,448 DEBUG main Library:addReader:309 - Регистрация читателя: начата проверка данных
+2026-12-20T05:13:48,448 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:13:48,448  WARN main BookValidator:validateReader:70 - Проверка читателя отклонена: передан пустой объект
+2026-12-20T05:13:48,449  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:13:48,449 DEBUG main Library:changeBookCipher:86 - Смена шифра книги: старый=B001, новый=   
+2026-12-20T05:13:48,449  WARN main Library:changeBookCipher:89 - Смена шифра отклонена: новый шифр пуст
+2026-12-20T05:13:48,454  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:13:48,454 DEBUG main Library:changeBookCipher:86 - Смена шифра книги: старый=B001, новый=
+2026-12-20T05:13:48,455  WARN main Library:changeBookCipher:89 - Смена шифра отклонена: новый шифр пуст
+2026-12-20T05:13:48,455  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:13:48,455 DEBUG main Library:changeBookCipher:86 - Смена шифра книги: старый=B001, новый=A
+2026-12-20T05:13:48,455  WARN main Library:changeBookCipher:93 - Смена шифра отклонена: новый шифр 'A' короче двух символов
+2026-12-20T05:13:48,486  WARN main SearchUtils:matchesNumber:33 - Числовой запрос 'abc' не распознан
+2026-12-20T05:20:44,844 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:20:44,860  WARN main BookValidator:validateReader:78 - Проверка читателя отклонена: билет '12' короче трёх символов
+2026-12-20T05:20:44,861 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,864  WARN main BookValidator:validateBook:58 - Проверка книги 'B001' отклонена: год 999 вне диапазона 1800-2026
+2026-12-20T05:20:44,865 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,866 DEBUG main BookValidator:validateBook:63 - Книга 'B001' успешно прошла проверку
+2026-12-20T05:20:44,869 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:20:44,869 DEBUG main BookValidator:validateReader:105 - Читатель '2024001' успешно прошёл проверку
+2026-12-20T05:20:44,871 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:20:44,871  WARN main BookValidator:validateReader:100 - Проверка читателя '2024001' отклонена: имя или фамилия короче двух символов
+2026-12-20T05:20:44,872 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,873 DEBUG main BookValidator:validateBook:63 - Книга 'B001' успешно прошла проверку
+2026-12-20T05:20:44,873 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,874  WARN main BookValidator:validateBook:42 - Проверка книги 'B001' отклонена: жанр '2020' содержит цифры
+2026-12-20T05:20:44,874 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:20:44,875  WARN main BookValidator:validateReader:90 - Проверка читателя '2024001' отклонена: не заполнено имя
+2026-12-20T05:20:44,876 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,876 DEBUG main BookValidator:validateBook:63 - Книга 'B001' успешно прошла проверку
+2026-12-20T05:20:44,877 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,877  WARN main BookValidator:validateBook:33 - Проверка книги 'B001' отклонена: не заполнен автор
+2026-12-20T05:20:44,878 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:20:44,879  WARN main BookValidator:validateReader:74 - Проверка читателя отклонена: не заполнен номер билета
+2026-12-20T05:20:44,880 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,881  WARN main BookValidator:validateBook:21 - Проверка книги отклонена: не заполнен шифр
+2026-12-20T05:20:44,881 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:20:44,882  WARN main BookValidator:validateReader:95 - Проверка читателя '2024001' отклонена: не заполнена фамилия
+2026-12-20T05:20:44,883 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:20:44,883  WARN main BookValidator:validateReader:74 - Проверка читателя отклонена: не заполнен номер билета
+2026-12-20T05:20:44,884 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,884  WARN main BookValidator:validateBook:17 - Проверка книги отклонена: передан пустой объект
+2026-12-20T05:20:44,889 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,889 DEBUG main BookValidator:validateBook:63 - Книга 'B001' успешно прошла проверку
+2026-12-20T05:20:44,890 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,890  WARN main BookValidator:validateBook:29 - Проверка книги 'B001' отклонена: не заполнено название
+2026-12-20T05:20:44,891 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,891  WARN main BookValidator:validateBook:42 - Проверка книги 'B001' отклонена: жанр 'Роман2' содержит цифры
+2026-12-20T05:20:44,892 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,892  WARN main BookValidator:validateBook:29 - Проверка книги 'B001' отклонена: не заполнено название
+2026-12-20T05:20:44,893 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:20:44,893  WARN main BookValidator:validateReader:70 - Проверка читателя отклонена: передан пустой объект
+2026-12-20T05:20:44,894 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,894  WARN main BookValidator:validateBook:25 - Проверка книги отклонена: шифр 'A' короче двух символов
+2026-12-20T05:20:44,895 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:20:44,895  WARN main BookValidator:validateReader:95 - Проверка читателя '2024001' отклонена: не заполнена фамилия
+2026-12-20T05:20:44,896 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,896  WARN main BookValidator:validateBook:37 - Проверка книги 'B001' отклонена: автор '12345' не содержит букв
+2026-12-20T05:20:44,897 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,898  WARN main BookValidator:validateBook:33 - Проверка книги 'B001' отклонена: не заполнен автор
+2026-12-20T05:20:44,898 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,899 DEBUG main BookValidator:validateBook:63 - Книга 'B001' успешно прошла проверку
+2026-12-20T05:20:44,899 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,899  WARN main BookValidator:validateBook:42 - Проверка книги 'B001' отклонена: жанр 'Фантастика 2' содержит цифры
+2026-12-20T05:20:44,902 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,902  WARN main BookValidator:validateBook:21 - Проверка книги отклонена: не заполнен шифр
+2026-12-20T05:20:44,903 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,903 DEBUG main BookValidator:validateBook:63 - Книга 'B001' успешно прошла проверку
+2026-12-20T05:20:44,904 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:20:44,904  WARN main BookValidator:validateReader:100 - Проверка читателя '2024001' отклонена: имя или фамилия короче двух символов
+2026-12-20T05:20:44,908 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,908  WARN main BookValidator:validateBook:37 - Проверка книги 'B001' отклонена: автор '123 456 !!!' не содержит букв
+2026-12-20T05:20:44,909 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,909  WARN main BookValidator:validateBook:29 - Проверка книги 'B001' отклонена: не заполнено название
+2026-12-20T05:20:44,910 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,910 DEBUG main BookValidator:validateBook:63 - Книга 'B001' успешно прошла проверку
+2026-12-20T05:20:44,910 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:20:44,911  WARN main BookValidator:validateReader:90 - Проверка читателя '2024001' отклонена: не заполнено имя
+2026-12-20T05:20:44,911 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,912  WARN main BookValidator:validateBook:58 - Проверка книги 'B001' отклонена: год 2101 вне диапазона 1800-2026
+2026-12-20T05:20:44,914 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,915  WARN main BookValidator:validateBook:37 - Проверка книги 'B001' отклонена: автор '777' не содержит букв
+2026-12-20T05:20:44,916 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:20:44,916  WARN main BookValidator:validateReader:95 - Проверка читателя '2024001' отклонена: не заполнена фамилия
+2026-12-20T05:20:44,916 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,916  WARN main BookValidator:validateBook:21 - Проверка книги отклонена: не заполнен шифр
+2026-12-20T05:20:44,917 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,917  WARN main BookValidator:validateBook:58 - Проверка книги 'B001' отклонена: год -1 вне диапазона 1800-2026
+2026-12-20T05:20:44,917 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,918 DEBUG main BookValidator:validateBook:63 - Книга 'B001' успешно прошла проверку
+2026-12-20T05:20:44,930  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:20:44,931 DEBUG main Library:addBook:34 - Добавление книги: начата проверка данных
+2026-12-20T05:20:44,931 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,931  WARN main BookValidator:validateBook:29 - Проверка книги 'B001' отклонена: не заполнено название
+2026-12-20T05:20:44,933  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:20:44,933 DEBUG main Library:changeBookCipher:86 - Смена шифра книги: старый=B001, новый=null
+2026-12-20T05:20:44,934  WARN main Library:changeBookCipher:89 - Смена шифра отклонена: новый шифр пуст
+2026-12-20T05:20:44,934  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:20:44,935 DEBUG main Library:addBook:34 - Добавление книги: начата проверка данных
+2026-12-20T05:20:44,935 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,935  WARN main BookValidator:validateBook:58 - Проверка книги 'B001' отклонена: год 999 вне диапазона 1800-2026
+2026-12-20T05:20:44,935  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:20:44,935 DEBUG main Library:addBook:34 - Добавление книги: начата проверка данных
+2026-12-20T05:20:44,936 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,936  WARN main BookValidator:validateBook:29 - Проверка книги 'B001' отклонена: не заполнено название
+2026-12-20T05:20:44,936  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:20:44,937  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:20:44,937 DEBUG main Library:addReader:309 - Регистрация читателя: начата проверка данных
+2026-12-20T05:20:44,937 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:20:44,937  WARN main BookValidator:validateReader:95 - Проверка читателя '2024001' отклонена: не заполнена фамилия
+2026-12-20T05:20:44,942  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:20:44,942 DEBUG main Library:addBook:34 - Добавление книги: начата проверка данных
+2026-12-20T05:20:44,942 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,942  WARN main BookValidator:validateBook:25 - Проверка книги отклонена: шифр 'A' короче двух символов
+2026-12-20T05:20:44,943  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:20:44,944 DEBUG main Library:addBook:34 - Добавление книги: начата проверка данных
+2026-12-20T05:20:44,944 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,944  WARN main BookValidator:validateBook:33 - Проверка книги 'B001' отклонена: не заполнен автор
+2026-12-20T05:20:44,944  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:20:44,945 DEBUG main Library:addBook:34 - Добавление книги: начата проверка данных
+2026-12-20T05:20:44,945 DEBUG main BookValidator:validateBook:14 - Начата проверка данных книги
+2026-12-20T05:20:44,945  WARN main BookValidator:validateBook:17 - Проверка книги отклонена: передан пустой объект
+2026-12-20T05:20:44,946  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:20:44,946 DEBUG main Library:changeBookCipher:86 - Смена шифра книги: старый=B001, новый=A
+2026-12-20T05:20:44,946  WARN main Library:changeBookCipher:93 - Смена шифра отклонена: новый шифр 'A' короче двух символов
+2026-12-20T05:20:44,946  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:20:44,947 DEBUG main Library:addReader:309 - Регистрация читателя: начата проверка данных
+2026-12-20T05:20:44,948 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:20:44,949  WARN main BookValidator:validateReader:78 - Проверка читателя отклонена: билет '12' короче трёх символов
+2026-12-20T05:20:44,949  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:20:44,949 DEBUG main Library:addReader:309 - Регистрация читателя: начата проверка данных
+2026-12-20T05:20:44,949 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:20:44,949  WARN main BookValidator:validateReader:95 - Проверка читателя '2024001' отклонена: не заполнена фамилия
+2026-12-20T05:20:44,953  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:20:44,954 DEBUG main Library:addReader:309 - Регистрация читателя: начата проверка данных
+2026-12-20T05:20:44,954 DEBUG main BookValidator:validateReader:67 - Начата проверка данных читателя
+2026-12-20T05:20:44,954  WARN main BookValidator:validateReader:70 - Проверка читателя отклонена: передан пустой объект
+2026-12-20T05:20:44,954  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:20:44,955 DEBUG main Library:changeBookCipher:86 - Смена шифра книги: старый=B001, новый=   
+2026-12-20T05:20:44,955  WARN main Library:changeBookCipher:89 - Смена шифра отклонена: новый шифр пуст
+2026-12-20T05:20:44,955  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:20:44,955 DEBUG main Library:changeBookCipher:86 - Смена шифра книги: старый=B001, новый=
+2026-12-20T05:20:44,955  WARN main Library:changeBookCipher:89 - Смена шифра отклонена: новый шифр пуст
+2026-12-20T05:20:44,955  INFO main Library:<init>:26 - Создан объект библиотеки 'Тестовая библиотека'
+2026-12-20T05:20:44,956 DEBUG main Library:changeBookCipher:86 - Смена шифра книги: старый=B001, новый=A
+2026-12-20T05:20:44,956  WARN main Library:changeBookCipher:93 - Смена шифра отклонена: новый шифр 'A' короче двух символов
+2026-12-20T05:20:44,970  WARN main SearchUtils:matchesNumber:33 - Числовой запрос 'abc' не распознан
