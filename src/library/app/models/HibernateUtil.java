@@ -15,7 +15,7 @@ import org.hibernate.cfg.Configuration;
  * Отказ инициализации записывается с уровнем FATAL, поскольку без фабрики
  * приложение не может работать с каталогом книг и списком читателей.</p>
  *
- * @author [Фамилия И.О.]
+ * @author  Котляр И.Р.
  * @version 1.0
  */
 public class HibernateUtil {
